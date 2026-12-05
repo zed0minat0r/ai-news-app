@@ -1,14 +1,84 @@
 [
   {
-    "title": "Micron exits mobile NAND after dropping its Crucial retail business",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "OpenAI Blog",
+    "date": "2026-12-05",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "category": "industry",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+    "id": 1,
+    "featured": true
+  },
+  {
+    "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
+    "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+    "source": "Tom's Hardware",
+    "date": "2026-12-05",
+    "summary": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
+    "category": "research",
+    "image": "https://cdn.mos.cms.futurecdn.net/pQRtDqEKCsjFZP2A4HFUPQ-1920-80.jpg",
+    "id": 2
+  },
+  {
+    "title": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+    "source": "Tom's Hardware",
+    "date": "2026-12-05",
+    "summary": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
+    "category": "models",
+    "image": "https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6-1920-80.png",
+    "id": 3
+  },
+  {
+    "title": "Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories",
+    "url": "https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
+    "source": "Tom's Hardware",
+    "date": "2026-12-05",
+    "summary": "With Tom's Hardware Premium, we don't simply offer ad-free reading across the entire website, but you can also feast upon our wealth of bonus stories ranging from exclusive local AI benchmarking and f...",
+    "category": "models",
+    "image": "https://cdn.mos.cms.futurecdn.net/44Wyn4aPnJiSWhPaQSPz9-1920-80.jpg",
+    "id": 4
+  },
+  {
+    "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+    "source": "Tom's Hardware",
+    "date": "2026-12-05",
+    "summary": "The pipeline feeding xAI's Colossus 2 data center vented 219 tonnes of natural gas to the atmosphere, as loss of air pressure in safety systems triggered emergency discharge",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/B7hqdFSaj86RQFLWofVmGo-1920-80.jpg",
+    "id": 5
+  },
+  {
+    "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
     "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
     "source": "Tom's Hardware",
     "date": "2026-12-05",
     "summary": "Micron CEO admits that the company has largely exited mobile 3D NAND market and is now focused entirely on data center SSDs.",
     "category": "industry",
     "image": "https://cdn.mos.cms.futurecdn.net/WTvZgSjoaa4tWDcMHV5ZQD-1920-80.jpg",
-    "id": 1,
-    "featured": true
+    "id": 6
+  },
+  {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "source": "TechCrunch",
+    "date": "2026-12-05",
+    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "category": "hardware",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+    "id": 7
+  },
+  {
+    "title": "Jensen Huang does not recall",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "source": "TechCrunch",
+    "date": "2026-12-05",
+    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "category": "industry",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+    "id": 8
   },
   {
     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -18,200 +88,17 @@
     "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
-    "id": 2
-  },
-  {
-    "title": "FileMayor – AI file organiser with plan-first and full undo",
-    "url": "https://www.filemayor.com/",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Article URL: https://www.filemayor.com/ Comments URL: https://news.ycombinator.com/item?id=50772418 Points: 1 # Comments: 0",
-    "category": "industry",
-    "image": "https://filemayor.com/opengraph-image?d539ce7abb9f7cd3",
-    "id": 3
-  },
-  {
-    "title": "Show HN: Roundtable-agent – Claude Code chairs the AI apps on my Android phone",
-    "url": "https://github.com/bluelikeness/roundtable-agent",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Article URL: https://github.com/bluelikeness/roundtable-agent Comments URL: https://news.ycombinator.com/item?id=50772204 Points: 1 # Comments: 0",
-    "category": "tools",
-    "image": "https://opengraph.githubassets.com/da04dde2787b81d852261834a0ea5a328648e88f211f3b816989e0f3f4734b60/bluelikeness/roundtable-agent",
-    "id": 4
-  },
-  {
-    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Article URL: https://www.bbc.com/news/articles/c6wy48yv4xw7o Comments URL: https://news.ycombinator.com/item?id=50771887 Points: 5 # Comments: 0",
-    "category": "industry",
-    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-    "id": 5
-  },
-  {
-    "title": "Quantum, AI, and Your Keys: You Don't Have to Do Anything",
-    "url": "https://gno.land/r/nym-nobody777/blog:p/quantum-ai-keys",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Article URL: https://gno.land/r/nym-nobody777/blog:p/quantum-ai-keys Comments URL: https://news.ycombinator.com/item?id=50771876 Points: 1 # Comments: 0",
-    "category": "industry",
-    "image": "https://gno.land/public/imgs/og-community-realm.png?v=17cac4100f43",
-    "id": 6
-  },
-  {
-    "title": "Against AI-Shaming",
-    "url": "https://nitter.click/i/article/2117700723345338412?__aragorn=O9bevrmaXdo_p2biTQFm26p0tWcQCLyvfgX84iZFFTxeS6Y5hIW77tA819xjI44eivBy5_RS&__galadriel=s-y36Yssy5-uoxnUiEExioZRFbWlvouDr5dfDX_iVtnNK73-Zglb2WuYLFWTfNezCmHCMNEwbe4G772zBSba4gMts2k4SlE5W-8ZTWDwD9VW1mX5RcrXqGKq4EEOnPIFscSyPa7fY63nYs1tnsHt9qP_zBeMVQP4o4SsHbgA6cyetsxAFE66lnC6PcKLFwnZ5HCCgcj1OqauQB-S",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Article URL: https://nitter.click/i/article/2117700723345338412?__aragorn=O9bevrmaXdo_p2biTQFm26p0tWcQCLyvfgX84iZFFTxeS6Y5hIW77tA819xjI44eivBy5_RS&__galadriel=s-y36Yssy5-uoxnUiEExioZRFbWlvouDr5dfDX_iV...",
-    "category": "research",
-    "id": 7
-  },
-  {
-    "title": "Anssi: Recent AI Advances and Their Impact on Cryptography [in French]",
-    "url": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Article URL: https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/ Comments URL: https://news.ycombinator.com/item?id=50771715 Points: 1 # ...",
-    "category": "industry",
-    "id": 8
-  },
-  {
-    "title": "Ask HN: You're the most tech savvy US President ever. What's your AI policy?",
-    "url": "https://news.ycombinator.com/item?id=50771681",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "I know AI policy has been discussed from a lot of angles here. But when you hear politicians speak, it's clear that they have no idea how anything actually works, or whether they've ever encountered A...",
-    "category": "industry",
     "id": 9
   },
   {
-    "title": "5-Yr-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Microsoft Lawsuit",
-    "url": "https://www.ibtimes.sg/5-year-old-cant-sleep-microsofts-ai-data-center-runs-24-7-families-sue-over-noise-vibrations-97039",
-    "source": "Hacker News",
+    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "source": "Wired",
     "date": "2026-12-05",
-    "summary": "Article URL: https://www.ibtimes.sg/5-year-old-cant-sleep-microsofts-ai-data-center-runs-24-7-families-sue-over-noise-vibrations-97039 Comments URL: https://news.ycombinator.com/item?id=50771596 Point...",
-    "category": "hardware",
-    "image": "https://cdn.data.ibtimes.sg/en/full/100537/new-jersey-families-sue-microsoft-over-ai-data-center-alleging-24-7-generator-noise-disrupting.jpg?w=1200&h=630?q=60",
+    "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+    "category": "industry",
+    "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/191:100/w_1280,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
     "id": 10
-  },
-  {
-    "title": "Ask HN: How are human creators distinguishing their work now in a sea of AI slop",
-    "url": "https://news.ycombinator.com/item?id=50771536",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "... in ways that can't be trivially copied by AI. Comments URL: https://news.ycombinator.com/item?id=50771536 Points: 3 # Comments: 0",
-    "category": "industry",
-    "id": 11
-  },
-  {
-    "title": "Avoid 256-bit ECC. AI solved elliptic curve discrete logarithm problem",
-    "url": "https://twitter.com/franzbruckhoff/status/2129058407898300662",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2129058407898300662 Comments URL: https://news.ycombinator.com/item?id=50771457 Points: 3 # Comments: 0",
-    "category": "industry",
-    "image": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg",
-    "id": 12
-  },
-  {
-    "title": "Show HN: I've built contextzip, a tool to package codebase for a free AI chat",
-    "url": "https://github.com/akadeepesh/contextzip",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Article URL: https://github.com/akadeepesh/contextzip Comments URL: https://news.ycombinator.com/item?id=50771415 Points: 2 # Comments: 0",
-    "category": "tools",
-    "image": "https://repository-images.githubusercontent.com/1238352328/4660ff4c-e7a2-469b-a745-6e942065c2c8",
-    "id": 13
-  },
-  {
-    "title": "I made a AI tutor, now its teaching in my uni for $0.0103 USD",
-    "url": "https://news.ycombinator.com/item?id=50771372",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "It teaches you by drawing on a whiteboard, explains you're any doubt in under 56 sec by drawing on the board. It's cheap to operate that is to answer you're each query that too by drawing on board it ...",
-    "category": "industry",
-    "id": 14
-  },
-  {
-    "title": "Experimenting with AI agents to make new browser engine from scratch",
-    "url": "https://news.ycombinator.com/item?id=50771349",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "This is an experiment where multiple ai agents build a completely new browser engine from scratch from a single prompt. Every decision is made by them. Of course, I won't expect much from this experim...",
-    "category": "industry",
-    "id": 15
-  },
-  {
-    "title": "A 32k-vocab tokenizer that matches GPT-4’s 100k compression",
-    "url": "https://github.com/Dev-qvinfor/BloatTokenizer32K",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Article URL: https://github.com/Dev-qvinfor/BloatTokenizer32K Comments URL: https://news.ycombinator.com/item?id=50771146 Points: 12 # Comments: 0",
-    "category": "models",
-    "image": "https://opengraph.githubassets.com/6b324d65b6fd5be9f15ca497e3cc82efb86f558c8e1b99d9246646413a2964d3/Dev-qvinfor/BloatTokenizer32K",
-    "id": 16
-  },
-  {
-    "title": "Quantization topic on GitHub – The Key to run larger LLM's on lesser hardware",
-    "url": "https://github.com/topics/quantization",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Article URL: https://github.com/topics/quantization Comments URL: https://news.ycombinator.com/item?id=50771025 Points: 2 # Comments: 0",
-    "category": "models",
-    "image": "https://github.githubassets.com/assets/github-logo-55c5b9a1fe52.png",
-    "id": 17
-  },
-  {
-    "title": "Major Gas Retailers Facing Class Action over AI-Based Price-Fixing Scheme",
-    "url": "https://www.classaction.org/news/kalibrate-lawsuit-major-gas-retailers-facing-class-action-over-alleged-ai-based-price-fixing-scheme",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Article URL: https://www.classaction.org/news/kalibrate-lawsuit-major-gas-retailers-facing-class-action-over-alleged-ai-based-price-fixing-scheme Comments URL: https://news.ycombinator.com/item?id=507...",
-    "category": "industry",
-    "image": "https://www.classaction.org/media/twitter-newswire-default.png",
-    "id": 18
-  },
-  {
-    "title": "Deterministic ~0.04ms pre-execution payout firewall for AI agents (MIT)",
-    "url": "https://news.ycombinator.com/item?id=50770821",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Comments URL: https://news.ycombinator.com/item?id=50770821 Points: 1 # Comments: 1",
-    "category": "industry",
-    "id": 19
-  },
-  {
-    "title": "Will AI Kill SaaS Like Streaming Disrupted Vinyl Records?",
-    "url": "https://neatread.net/will-ai-kill-saas-like-streaming-disrupted-vinyl-records",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Article URL: https://neatread.net/will-ai-kill-saas-like-streaming-disrupted-vinyl-records Comments URL: https://news.ycombinator.com/item?id=50770740 Points: 2 # Comments: 2",
-    "category": "industry",
-    "image": "https://neatread.net/img/d359254b-b450-4fac-b45d-e9f8a541019a",
-    "id": 20
-  },
-  {
-    "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
-    "url": "https://uikits.tech",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "Article URL: https://uikits.tech Comments URL: https://news.ycombinator.com/item?id=50770664 Points: 4 # Comments: 1",
-    "category": "industry",
-    "image": "https://uikits.tech/opengraph-image?9e2eacae2c667639",
-    "id": 21
-  },
-  {
-    "title": "Show HN: Pulse – Give your AI harnesses subscription usage context",
-    "url": "https://github.com/ashwnn/pulse",
-    "source": "Hacker News",
-    "date": "2026-12-05",
-    "summary": "I'm a broke student with ~$50/month spread across random-ass AI plans. I use Claude to distribute work so I built this so my agents know how much usage I have left and can spread work accordingly. Com...",
-    "category": "models",
-    "image": "https://opengraph.githubassets.com/88006f8b8faec3f4a8c27babd16c0d87b26271c9b028735971ff19b653f9f603/ashwnn/pulse",
-    "id": 22
   },
   {
     "title": "Expanding AI access for California’s public servants",
@@ -221,7 +108,7 @@
     "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
     "category": "models",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
-    "id": 23
+    "id": 11
   },
   {
     "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -231,7 +118,7 @@
     "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
     "category": "tools",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
-    "id": 24
+    "id": 12
   },
   {
     "title": "Intel’s Nova Lake processors will not require new CPU cooler",
@@ -241,7 +128,7 @@
     "summary": "Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that existing LGA 1851-compatible coolers will support Nova Lake.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/mPLeYQKmwFYAvaM68oVSb7-1920-80.jpg",
-    "id": 25
+    "id": 13
   },
   {
     "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
@@ -251,7 +138,7 @@
     "summary": "Sogen Handa said that they built the website as a form of social activism.",
     "category": "industry",
     "image": "https://cdn.mos.cms.futurecdn.net/ggTmmFBapbhz9HsKxnu2ej-1920-80.png",
-    "id": 26
+    "id": 14
   },
   {
     "title": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers",
@@ -261,7 +148,7 @@
     "summary": "The Kioxia CD9P-R 7.68TB E3.S data center SSD beats its rated speeds and holds a steady write rate, though sequential writes cap near 7.2 GB/s.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/DXH9e4KkprEfkgFszMFEoQ-1920-80.jpg",
-    "id": 27
+    "id": 15
   },
   {
     "title": "Intel Foundry customers mulling equity investments, CFO reveals",
@@ -271,7 +158,7 @@
     "summary": "Intel is set to tangibly increase CapEx spending on new production capacity as some customers are mulling to make equity investments in the company to secure production capacity in the future.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/sc4jMRDcUQARDogxU6vbKM-1920-80.jpg",
-    "id": 28
+    "id": 16
   },
   {
     "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
@@ -281,7 +168,7 @@
     "summary": "As Valve struggles to stock its Steam Deck due to ongoing supply chain problems, AMD has rereleased its APU as the Ryzen 5 7525U for budget laptops.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/YZyzJanYmorEVRZ5yxqfwX-1920-80.jpg",
-    "id": 29
+    "id": 17
   },
   {
     "title": "US senators grill Jensen Huang on chip smuggling during brutal hearing",
@@ -291,7 +178,7 @@
     "summary": "Jensen Huang stood in front of the U.S. Senate Banking committee as they investigated the allegations of chip smuggling into China.",
     "category": "industry",
     "image": "https://cdn.mos.cms.futurecdn.net/KWuz3gxFWkGVHapXjGyBGo-1920-80.jpg",
-    "id": 30
+    "id": 18
   },
   {
     "title": "Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS",
@@ -301,7 +188,7 @@
     "summary": "Where large enterprise SSD roadmaps stand on capacity and speed, from the NAND makers to DapuStor, Phison and FADU, date by date.",
     "category": "industry",
     "image": "https://cdn.mos.cms.futurecdn.net/EWskDsxDYseCaTQ3rpWrqh-1920-80.jpg",
-    "id": 31
+    "id": 19
   },
   {
     "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
@@ -311,7 +198,7 @@
     "summary": "A YouTuber has added AI agents to his 1994 Jeep Cherokee, originally using it to pass an emissions test; it now can control the entire vehicle.",
     "category": "models",
     "image": "https://cdn.mos.cms.futurecdn.net/T9BoZcTAABrisDLhPY8da6-1920-80.jpg",
-    "id": 32
+    "id": 20
   },
   {
     "title": "UALink adopters drop the technology as Marvell cancels native UALink switches — ‘as they say in the networking business, Ethernet always wins’ says CEO during earnings call",
@@ -321,7 +208,7 @@
     "summary": "Marvell abandons development of native UALink switches, set to focus on UALink-over-Ethernet, Ethernet for scale-up Networking, other Ethernet-based solutions for scale-up connectivity.",
     "category": "industry",
     "image": "https://cdn.mos.cms.futurecdn.net/yEQRddDEsosEnjv5nqKSM5-1920-80.jpg",
-    "id": 33
+    "id": 21
   },
   {
     "title": "Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran",
@@ -331,7 +218,7 @@
     "summary": "Chinese satellite company trains AI on Nvidia GPUs, then sells satellite images to Iran's Revolutionary Guard.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/NDYmvnj6HbULJUmwLheCRG-1920-80.jpg",
-    "id": 34
+    "id": 22
   },
   {
     "title": "Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck",
@@ -341,7 +228,7 @@
     "summary": "Modder finally overclock his RTX 3050 after three years with Claude's help — automating testing and data collection proved invaluable in locating hidden power limit",
     "category": "models",
     "image": "https://cdn.mos.cms.futurecdn.net/zvzatDnWkmuZurZoRJVYaY-1920-80.png",
-    "id": 35
+    "id": 23
   },
   {
     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -351,7 +238,7 @@
     "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
     "category": "hardware",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
-    "id": 36
+    "id": 24
   },
   {
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
@@ -361,7 +248,7 @@
     "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
     "category": "research",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
-    "id": 37
+    "id": 25
   },
   {
     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -371,7 +258,7 @@
     "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
     "category": "hardware",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
-    "id": 38
+    "id": 26
   },
   {
     "title": "The biggest obstacle to runaway AI is paying for compute",
@@ -381,7 +268,7 @@
     "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
-    "id": 39
+    "id": 27
   },
   {
     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -391,7 +278,7 @@
     "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
-    "id": 40
+    "id": 28
   },
   {
     "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
@@ -401,7 +288,7 @@
     "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731",
-    "id": 41
+    "id": 29
   },
   {
     "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -411,7 +298,7 @@
     "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab ...",
     "category": "industry",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
-    "id": 42
+    "id": 30
   },
   {
     "title": "AI Kids Toys Are Close to Extinction This Christmas",
@@ -421,7 +308,7 @@
     "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
     "category": "industry",
     "image": "https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/191:100/w_1280,c_limit/GettyImages-2244624735.jpg",
-    "id": 43
+    "id": 31
   },
   {
     "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
@@ -431,7 +318,7 @@
     "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
     "category": "research",
     "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/191:100/w_1280,c_limit/112326-AI%20Math%20Error.jpg",
-    "id": 44
+    "id": 32
   },
   {
     "title": "Ash: a leading Physical AI model built for the edge",
@@ -441,7 +328,7 @@
     "summary": "",
     "category": "industry",
     "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
-    "id": 45
+    "id": 33
   },
   {
     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -451,7 +338,7 @@
     "summary": "",
     "category": "models",
     "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
-    "id": 46
+    "id": 34
   },
   {
     "title": "How we measure alignment",
@@ -461,7 +348,7 @@
     "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
     "category": "research",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
-    "id": 47
+    "id": 35
   },
   {
     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -471,7 +358,7 @@
     "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
     "category": "industry",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
-    "id": 48
+    "id": 36
   },
   {
     "title": "Pillsbury is rethinking access to its collective legal knowledge",
@@ -481,7 +368,7 @@
     "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
     "category": "industry",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
-    "id": 49
+    "id": 37
   },
   {
     "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -491,6 +378,126 @@
     "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
     "category": "models",
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+    "id": 38
+  },
+  {
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "source": "Google AI Blog",
+    "date": "2026-12-03",
+    "summary": "Here are Google’s latest AI updates from November 2026",
+    "category": "industry",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+    "id": 39
+  },
+  {
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "source": "Google AI Blog",
+    "date": "2026-12-03",
+    "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+    "category": "models",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+    "id": 40
+  },
+  {
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "source": "NVIDIA Blog",
+    "date": "2026-12-03",
+    "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he ...",
+    "category": "hardware",
+    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_1.jpg",
+    "id": 41
+  },
+  {
+    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+    "source": "NVIDIA Blog",
+    "date": "2026-12-03",
+    "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation c...",
+    "category": "hardware",
+    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-scaled.jpg",
+    "id": 42
+  },
+  {
+    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+    "source": "NVIDIA Blog",
+    "date": "2026-12-03",
+    "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanw...",
+    "category": "hardware",
+    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/Stanwyck-Quantum_1920x1080.png",
+    "id": 43
+  },
+  {
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "source": "NVIDIA Blog",
+    "date": "2026-12-03",
+    "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory ...",
+    "category": "hardware",
+    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-scaled.jpg",
+    "id": 44
+  },
+  {
+    "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
+    "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
+    "source": "Tom's Hardware",
+    "date": "2026-12-03",
+    "summary": "Democrat Gregory Meeks questions how the U.S. government circumvented the law to get fees from AI accelerators sold to China as Nvidia donated $25 billion to Trump's White House ballroom project, part...",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/qJEbySL9H7v2r8AQ5gQE3j-1920-80.jpg",
+    "id": 45
+  },
+  {
+    "title": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
+    "source": "Tom's Hardware",
+    "date": "2026-12-03",
+    "summary": "Cloudflare moves up second half of shift to post-quantum encryption — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/UJBj6bVy5nYCQfsb753fTR-1920-80.jpg",
+    "id": 46
+  },
+  {
+    "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
+    "source": "Tom's Hardware",
+    "date": "2026-12-03",
+    "summary": "Cries of encryption-devouring AI wolves that turned out to be sheep — a retrospective on the Anthropic paper that was rumored to break RSA",
+    "category": "research",
+    "image": "https://cdn.mos.cms.futurecdn.net/fBzyzqpP48fVbUj2vprqx9-1920-80.jpg",
+    "id": 47
+  },
+  {
+    "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+    "source": "Tom's Hardware",
+    "date": "2026-12-03",
+    "summary": "Nvidia made a number of open-model announcements at GTC Washington, including launching its own high-end Nemotron 4 and a new Nemotron 3.5 decision model. This comes in the wake of America shutting do...",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/VafXSWpWLe5h5mc22pfBPA-1920-80.jpg",
+    "id": 48
+  },
+  {
+    "title": "New open-source Linux Nvidia GPU driver unlocks hidden performance and features",
+    "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+    "source": "Tom's Hardware",
+    "date": "2026-12-03",
+    "summary": "New open-source Linux Nvidia driver unlocks hidden performance and features, including a 26% VRAM bandwidth boost on Tesla V100 cards, inter-card comms, and full telemetry",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/tNgh3rQY7TUdYQ5NUrYEHk-1920-80.jpg",
+    "id": 49
+  },
+  {
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "source": "TechCrunch",
+    "date": "2026-12-03",
+    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+    "category": "tools",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
     "id": 50
   }
 ]
