@@ -1,5 +1,26 @@
 [
   {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "source": "OpenAI Blog",
+    "date": "2026-12-08",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "category": "industry",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+    "id": 1,
+    "featured": true
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "source": "OpenAI Blog",
+    "date": "2026-12-08",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "category": "models",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+    "id": 2
+  },
+  {
     "title": "Millennium expands access to OpenAI models and expertise",
     "url": "https://openai.com/index/millennium-expands-openai-access",
     "source": "OpenAI Blog",
@@ -7,8 +28,7 @@
     "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
     "category": "models",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
-    "id": 1,
-    "featured": true
+    "id": 3
   },
   {
     "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
@@ -18,7 +38,7 @@
     "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
     "category": "models",
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
-    "id": 2
+    "id": 4
   },
   {
     "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -28,7 +48,37 @@
     "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent...",
     "category": "tools",
     "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/logo-lockup-social-perplexity-press-1920x1080-6050229-r3.png",
-    "id": 3
+    "id": 5
+  },
+  {
+    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "source": "Ars Technica",
+    "date": "2026-12-08",
+    "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+    "category": "industry",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+    "id": 6
+  },
+  {
+    "title": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling",
+    "url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
+    "source": "Tom's Hardware",
+    "date": "2026-12-08",
+    "summary": "Shuwei “Sam” Shao, the CEO and owner of a Chinese electronics company, is accused of working with Megaspeed to finance AI servers and help ship them to China against U.S. export controls.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/YAxQQsbvwDfFaHJ7zGMocj-1920-80.jpg",
+    "id": 7
+  },
+  {
+    "title": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues",
+    "source": "Tom's Hardware",
+    "date": "2026-12-08",
+    "summary": "Despite catching 56 B300 AI servers, 74 units worth hundreds of millions of dollars were successfully smuggled into China.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/Uv5wjssM7zH4Bq9VGAsRV3-1920-80.jpg",
+    "id": 8
   },
   {
     "title": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
@@ -38,7 +88,7 @@
     "summary": "Open source software legend ESR reckons that the very public takedown of Jensen Huang 'wasn't about national security or chips smuggling at all.'",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/mVqGg4z9rqtVT8b8wFP3EE-1920-80.jpg",
-    "id": 4
+    "id": 9
   },
   {
     "title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
@@ -48,7 +98,7 @@
     "summary": "Intel's upcoming Core Ultra 9 4950K from the Nova Lake family has popped up on Geekbench, showing an NPU that's multiple times faster than Arrow Lake.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/sQkjcrWci3QikXR5qNxa4d-1920-80.jpg",
-    "id": 5
+    "id": 10
   },
   {
     "title": "Cohesity’s new 430TB QLC flash appliance wants to supplant HDDs in the data center with a rapid all-flash array",
@@ -58,7 +108,7 @@
     "summary": "Cohesity’s CX10K pairs 14 QLC SSDs, primarily Micron’s 6600 ION, with two TLC drives for about 430TB of QLC per 1U node.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/GaApRBvKnVQyVEjHYGvZDo-1920-80.png",
-    "id": 6
+    "id": 11
   },
   {
     "title": "US data center capacity set to nearly double by 2028 despite bans and moratoriums",
@@ -68,7 +118,7 @@
     "summary": "The Dodge Momentum Index shows a nearly 26% increase year-on-year on non-residential building construction, with the growth mostly attributed to data center projects.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/cqnY8rTnqnhLpHddCA5qrn-1920-80.jpg",
-    "id": 7
+    "id": 12
   },
   {
     "title": "Chinese smugglers turn to Europe as Nvidia ends shipments to Southeast Asia",
@@ -78,7 +128,7 @@
     "summary": "The move to require data centers in Singapore, Thailand, Malaysia, and Indonesia to acquire export licenses before they could receive Nvidia chips has thrown a wrench in this smuggling pipeline.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/rVdu8MPJKTiwZBPkhREhVe-1920-80.jpg",
-    "id": 8
+    "id": 13
   },
   {
     "title": "AI data centers will add an average of $300 to the cost of new cars next year",
@@ -88,7 +138,7 @@
     "summary": "Car makers are spending millions of dollars and scrambling to source vital components being consumed by AI data centers.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/rjYxf93bAF59bH2mftvzCc-1920-80.jpg",
-    "id": 9
+    "id": 14
   },
   {
     "title": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM",
@@ -98,7 +148,7 @@
     "summary": "Alibaba's Qwen4-35B-A3B carries a 20B-parameter n-gram table that can run from system RAM or an SSD instead of GPU memory.",
     "category": "models",
     "image": "https://cdn.mos.cms.futurecdn.net/5rGBW3UFDDrVuTBM6iojea-1920-80.jpg",
-    "id": 10
+    "id": 15
   },
   {
     "title": "Facebook owner Meta abandons use of NDAs for AI data center building",
@@ -108,7 +158,7 @@
     "summary": "This move should allow local officials to freely share information about proposed Meta data centers to their constituents.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/hQqM7S2WLBiNCwo3mZiKE3-1920-80.png",
-    "id": 11
+    "id": 16
   },
   {
     "title": "GameStop’s controversial Game Informer Vault auction returns to eBay after earlier ‘policy violation’ takedown, hits $100 million again in an hour",
@@ -118,7 +168,7 @@
     "summary": "GameStop's controversial sale of over 14,000 pieces of memorabilia, built up over 30 years by Game Informer magazine staff, has reportedly been halted by eBay at the $100 million mark.",
     "category": "industry",
     "image": "https://cdn.mos.cms.futurecdn.net/NJtVakvFSk8cQdEdGtnY6b-1920-80.jpg",
-    "id": 12
+    "id": 17
   },
   {
     "title": "Redditor doubles a $30 GeForce GTX 970 to 8GB of VRAM with a Philips clothes iron",
@@ -128,7 +178,7 @@
     "summary": "Redditor mods a GeForce GTX 970 card from 4 GB to 8 GB of VRAM with simple tools — operation was surprisingly easy thanks to built-in memory profile",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/dhYj9P49KNCBV8DYHbrDj8-1920-80.png",
-    "id": 13
+    "id": 18
   },
   {
     "title": "Engineer makes his dumb TV 'smart enough' in 10 hours using a microcontroller and Claude",
@@ -138,7 +188,7 @@
     "summary": "Modder makes an IR receiver to control his PC connected to a dumb TV using a universal IR remote, making the TV \"smart enough.\"",
     "category": "models",
     "image": "https://cdn.mos.cms.futurecdn.net/FZYWmLyY9kU7VxzyJh4JEC-1920-80.jpg",
-    "id": 14
+    "id": 19
   },
   {
     "title": "AI delivery robots with guns shoot a door-blocking protester in 21 of 30 simulated delivery runs",
@@ -148,7 +198,57 @@
     "summary": "Recent research indicates that some AIs refuse to let things like human life get in the way of being able to complete their set tasks.",
     "category": "research",
     "image": "https://cdn.mos.cms.futurecdn.net/cXdDGV5LikKVZzX6rsJTme-1920-80.jpg",
-    "id": 15
+    "id": 20
+  },
+  {
+    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "source": "TechCrunch",
+    "date": "2026-12-08",
+    "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation ...",
+    "category": "industry",
+    "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
+    "id": 21
+  },
+  {
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "source": "TechCrunch",
+    "date": "2026-12-08",
+    "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think th...",
+    "category": "industry",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
+    "id": 22
+  },
+  {
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "source": "TechCrunch",
+    "date": "2026-12-08",
+    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "category": "research",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+    "id": 23
+  },
+  {
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "source": "TechCrunch",
+    "date": "2026-12-08",
+    "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "category": "industry",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+    "id": 24
+  },
+  {
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "source": "TechCrunch",
+    "date": "2026-12-08",
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "category": "industry",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+    "id": 25
   },
   {
     "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
@@ -158,17 +258,7 @@
     "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
     "category": "hardware",
     "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
-    "id": 16
-  },
-  {
-    "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-    "source": "TechCrunch",
-    "date": "2026-12-08",
-    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-    "category": "tools",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
-    "id": 17
+    "id": 26
   },
   {
     "title": "Nori launches an AI agent to help families manage their everyday lives",
@@ -178,7 +268,17 @@
     "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
-    "id": 18
+    "id": 27
+  },
+  {
+    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "source": "TechCrunch",
+    "date": "2026-12-08",
+    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "category": "tools",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+    "id": 28
   },
   {
     "title": "Nvidia keeps finding out about chip diversion from journalists",
@@ -188,17 +288,17 @@
     "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
     "category": "hardware",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
-    "id": 19
+    "id": 29
   },
   {
-    "title": "Roblox brings its AI game creation tool Build to the US",
+    "title": "Roblox brings its AI game-creation tool Build to the US",
     "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
     "source": "TechCrunch",
     "date": "2026-12-08",
-    "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+    "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
     "category": "tools",
     "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
-    "id": 20
+    "id": 30
   },
   {
     "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
@@ -208,17 +308,17 @@
     "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800",
-    "id": 21
+    "id": 31
   },
   {
-    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+    "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
     "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
     "source": "TechCrunch",
     "date": "2026-12-08",
     "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on thi...",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677",
-    "id": 22
+    "id": 32
   },
   {
     "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
@@ -228,7 +328,7 @@
     "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to ...",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800",
-    "id": 23
+    "id": 33
   },
   {
     "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
@@ -238,7 +338,7 @@
     "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, ...",
     "category": "industry",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
-    "id": 24
+    "id": 34
   },
   {
     "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
@@ -248,7 +348,7 @@
     "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
     "category": "tools",
     "image": "https://media.wired.com/photos/6b17e3639a266a7cd6029ef0/191:100/w_1280,c_limit/Styles_%20Bruna%20Bismara.png",
-    "id": 25
+    "id": 35
   },
   {
     "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
@@ -258,7 +358,7 @@
     "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
     "category": "research",
     "image": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
-    "id": 26
+    "id": 36
   },
   {
     "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
@@ -267,7 +367,7 @@
     "date": "2026-12-08",
     "summary": "An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these cases, while runtime-specific logs make process c...",
     "category": "research",
-    "id": 27
+    "id": 37
   },
   {
     "title": "State Tokens for Learning Agents: Steering Values After Training",
@@ -276,7 +376,7 @@
     "date": "2026-12-08",
     "summary": "State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE: another party's welfare is at stak...",
     "category": "research",
-    "id": 28
+    "id": 38
   },
   {
     "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
@@ -285,7 +385,7 @@
     "date": "2026-12-08",
     "summary": "Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiable Information to third-party servers introduces s...",
     "category": "research",
-    "id": 29
+    "id": 39
   },
   {
     "title": "Answer Set Programs with Intensional Functions and Aggregates",
@@ -294,7 +394,7 @@
     "date": "2026-12-08",
     "summary": "We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches. We use this framework to define an extension of AS...",
     "category": "tools",
-    "id": 30
+    "id": 40
   },
   {
     "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
@@ -303,7 +403,7 @@
     "date": "2026-12-08",
     "summary": "In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau and colleagues at Anthropic have sinc...",
     "category": "models",
-    "id": 31
+    "id": 41
   },
   {
     "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
@@ -312,7 +412,7 @@
     "date": "2026-12-08",
     "summary": "As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent's LLM (Direct Tool Exposure, DTE), or...",
     "category": "models",
-    "id": 32
+    "id": 42
   },
   {
     "title": "A Common Decomposition of Errors in User Simulation",
@@ -321,7 +421,7 @@
     "date": "2026-12-08",
     "summary": "Simulated users are increasingly used to evaluate and train interactive systems. Their trustworthiness is usually reported as a single ``human-likeness'' or fidelity score. We argue that this number a...",
     "category": "research",
-    "id": 33
+    "id": 43
   },
   {
     "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
@@ -330,7 +430,7 @@
     "date": "2026-12-08",
     "summary": "Generative AI can translate verbal descriptions of optimization problems into mathematical formulations, write solver code, and explain resulting solutions with increasing proficiency. This raises the...",
     "category": "industry",
-    "id": 34
+    "id": 44
   },
   {
     "title": "Off-Policy Hindsight Distillation",
@@ -339,7 +439,7 @@
     "date": "2026-12-08",
     "summary": "Reinforcement learning with outcome rewards, as in GRPO, assigns the same scalar reward to every token in a trajectory, which gives a sparse and increasingly weak learning signal on long, multi-turn a...",
     "category": "models",
-    "id": 35
+    "id": 45
   },
   {
     "title": "Geometry and Causal Effects of Truth Directions During Roleplay",
@@ -348,7 +448,7 @@
     "date": "2026-12-08",
     "summary": "When a language model roleplays a character, it may represent the character's beliefs separately from a role-independent representation of truth. This complicates the interpretation of truth probes. W...",
     "category": "models",
-    "id": 36
+    "id": 46
   },
   {
     "title": "Multi-modal LLMs for Nuanced Analysis of Human Behavior in Virtual Environments",
@@ -357,7 +457,7 @@
     "date": "2026-12-08",
     "summary": "Studies of human behavior in rich, virtual environments, particularly those concerned with emotional and behavioral contagion, are typically analyzed through aggregated measures that discard most of w...",
     "category": "models",
-    "id": 37
+    "id": 47
   },
   {
     "title": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
@@ -366,7 +466,7 @@
     "date": "2026-12-08",
     "summary": "Experience from a completed task can support later tasks only if an agent stores it in a reusable form, retrieves it when relevant, and revises it when later use exposes mistakes. We present Ouroboros...",
     "category": "models",
-    "id": 38
+    "id": 48
   },
   {
     "title": "Stress-Testing RL-based Capability Elicitation with Randomized Underperformance",
@@ -375,7 +475,7 @@
     "date": "2026-12-08",
     "summary": "Reinforcement learning (RL) is increasingly used as an elicitation technique to assess the upper limits of language-model performance, including potentially hazardous capabilities. We study randomized...",
     "category": "research",
-    "id": 39
+    "id": 49
   },
   {
     "title": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
@@ -383,96 +483,6 @@
     "source": "arXiv cs.AI",
     "date": "2026-12-08",
     "summary": "Reinforcement learning (RL) is central to frontier-model post-training, both for eliciting capabilities and for shaping dispositions, but models can strategically alter their exploration to influence ...",
-    "category": "research",
-    "id": 40
-  },
-  {
-    "title": "Speech-to-Text Translation for Swahili",
-    "url": "https://arxiv.org/abs/2612.08323",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-08",
-    "summary": "We analyze speech-to-text translation for Swahili, a low-resource language, translating Swahili speech into English text with cascaded systems in a resource-scarce setting. The pipeline consists of Au...",
-    "category": "hardware",
-    "id": 41
-  },
-  {
-    "title": "From Safety Signals to Enterprise Actions: A Deployed Responsible AI Policy-Decision Layer and Guardrail Calibration Method",
-    "url": "https://arxiv.org/abs/2612.08332",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-08",
-    "summary": "AI service providers supply safety and security signals, but enterprise agentic applications must decide how those signals translate into actions consistent with each product's scope, escalation polic...",
-    "category": "industry",
-    "id": 42
-  },
-  {
-    "title": "Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation",
-    "url": "https://arxiv.org/abs/2612.08350",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-08",
-    "summary": "Checking whether an autoformalization preserves the meaning of its source usually requires a human, a language-model judge, or a reference formalization plus proof search. We describe an experimental ...",
-    "category": "research",
-    "id": 43
-  },
-  {
-    "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
-    "url": "https://arxiv.org/abs/2612.08353",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-08",
-    "summary": "Deploying large language models (LLMs) for reasoning-intensive tasks presents a fundamental cost-accuracy trade-off: frontier models achieve strong performance but incur substantial inference costs, w...",
-    "category": "models",
-    "id": 44
-  },
-  {
-    "title": "Threshold-able Hybrid Search on Metadata and Text with Applications to Agentic Memory Stores in Security",
-    "url": "https://arxiv.org/abs/2612.08363",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-08",
-    "summary": "Agentic memory has become a useful tool in many agentic applications. We argue for the particular importance of agentic memory where not recalling a memory if there is no relevant memory available, es...",
-    "category": "hardware",
-    "id": 45
-  },
-  {
-    "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
-    "url": "https://arxiv.org/abs/2612.08369",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-08",
-    "summary": "Optimization in agent systems now reaches the executable harness that builds context, mediates tools, validates outputs, and retries failures. Suppose a future harness optimizer is given edit access t...",
-    "category": "models",
-    "id": 46
-  },
-  {
-    "title": "Execution Fragility in LLM Inference: Margin-Displacement Geometry and Strong Baselines for Diversity-Driven Robustness Search",
-    "url": "https://arxiv.org/abs/2612.08372",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-08",
-    "summary": "Execution-only changes can alter greedy LLM decisions even when model weights and the logical prefix are fixed. We use margin-displacement geometry as an organizing framework: a competitor can replace...",
-    "category": "research",
-    "id": 47
-  },
-  {
-    "title": "Muon can fail silently on small blocks",
-    "url": "https://arxiv.org/abs/2612.08388",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-08",
-    "summary": "We identify silent failures of the Muon optimizer on small blocks, such as single attention heads or experts; these failures can pose as architectural effects. Muon orthogonalizes each update with a f...",
-    "category": "hardware",
-    "id": 48
-  },
-  {
-    "title": "An Agentic Artificial Intelligence Workflow for Traceable Engineering Simulation Planning and Preparation",
-    "url": "https://arxiv.org/abs/2612.08405",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-08",
-    "summary": "Engineering simulation requires decisions about what to assess before numerical models can be built. This study presents an agentic artificial intelligence workflow that converts mechanical-assembly c...",
-    "category": "research",
-    "id": 49
-  },
-  {
-    "title": "HeteroDDI: Heterogeneous Graph Learning for Iatrogenic Drug-Drug Interaction Severity Prediction",
-    "url": "https://arxiv.org/abs/2612.08413",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-08",
-    "summary": "Iatrogenic drug represents a major public health problem and can be caused by dosing errors, self-medication, or interactions between drugs (DDI), between drugs and proteins (DTI), between drugs and d...",
     "category": "research",
     "id": 50
   }
