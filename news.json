@@ -1,14 +1,154 @@
 [
   {
-    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "OpenAI Blog",
+    "date": "2026-12-18",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "category": "hardware",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+    "id": 1,
+    "featured": true
+  },
+  {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "OpenAI Blog",
+    "date": "2026-12-18",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "category": "models",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+    "id": 2
+  },
+  {
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI Blog",
+    "date": "2026-12-18",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "category": "models",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+    "id": 3
+  },
+  {
+    "title": "AMD’s 22-core ‘Medusa Point’ APU surfaces with Radeon 960M graphics",
+    "url": "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result",
+    "source": "Tom's Hardware",
+    "date": "2026-12-18",
+    "summary": "AMD's next-generation mobile processor could combine a 10-core Zen 6 APU with a 12-core chiplet, while retaining RDNA 3.5 integrated graphics.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/9RbcgLQz2F5o3E3DkoVzeG-1920-80.jpg",
+    "id": 4
+  },
+  {
+    "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system",
+    "source": "Tom's Hardware",
+    "date": "2026-12-18",
+    "summary": "Closed-loop chip cooling could reduce on-site data center water consumption to near-zero, but it doesn't address off-site water usage, which constitutes the bulk of critics' concerns. Power plants and...",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/vp9ChMgbsivtLzRbj9epB9-1920-80.jpg",
+    "id": 5
+  },
+  {
+    "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap",
+    "url": "https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start",
+    "source": "Tom's Hardware",
+    "date": "2026-12-18",
+    "summary": "Strix Halo’s widespread availability hasn’t translated to dominance among local AI trailblazers. The ongoing problem for AMD’s local AI ambitions isn't the adoption of its hardware. The problem runs d...",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/gouCtmSHKJJLP8CP9BpbQ3-1920-80.jpg",
+    "id": 6
+  },
+  {
+    "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+    "source": "Tom's Hardware",
+    "date": "2026-12-18",
+    "summary": "Nvidia is seeking to lend servers to data center providers instead of selling them to adopt a new business model and lower the risk of hardware smuggling to China.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/iaLn9eep6ryDrWj6V9zkb9-1920-80.jpg",
+    "id": 7
+  },
+  {
+    "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
+    "source": "Tom's Hardware",
+    "date": "2026-12-18",
+    "summary": "The Chinese tech giant is asking some of its customers to bring their own HBM chips for the Huawei AI chips they're buying, but domestic supply remains constrained.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/GgPdYEHgr4MXhF4VFT3HtR-1920-80.png",
+    "id": 8
+  },
+  {
+    "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments",
+    "url": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
+    "source": "Tom's Hardware",
+    "date": "2026-12-18",
+    "summary": "Demand from Chinese hyperscalers for 3D NAND and DRAM is getting weaker as CXMT and YMTC are ramping up production. But could this lower memory prices in China?",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/7xYnxUZcYTW9m5r62TLgaG-1920-80.jpg",
+    "id": 9
+  },
+  {
+    "title": "Researchers use AI to piece together a millennia-old Babylonian text",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda",
+    "source": "Tom's Hardware",
+    "date": "2026-12-18",
+    "summary": "Professors have used AI models to dig deeper into history, uncovering an additional 20 percent of an epic about the destruction of Babylonia.",
+    "category": "research",
+    "image": "https://cdn.mos.cms.futurecdn.net/MCdbCWAkZsh8cJS3UToZik-1920-80.jpg",
+    "id": 10
+  },
+  {
+    "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
+    "source": "Tom's Hardware",
+    "date": "2026-12-18",
+    "summary": "Mistral 5 Flash and Nano, pretrained with Nvidia, score 40.4 and 35.6 on Artificial Analysis’ index, and Nano runs on one H100.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/Wf6LrQaoRGXsY22mUspKSS-1920-80.jpg",
+    "id": 11
+  },
+  {
+    "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
+    "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
+    "source": "Tom's Hardware",
+    "date": "2026-12-18",
+    "summary": "Multiple members of the Nvidia board and its general counsel, Tim Teter, have been invited to the U.S. Senate Banking Committee to give public testimony on AI chip smuggling.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/xvsSkBmSjmjPCPZkKa3aUi-1920-80.jpg",
+    "id": 12
+  },
+  {
+    "title": "Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds",
+    "source": "Tom's Hardware",
+    "date": "2026-12-18",
+    "summary": "Open-source ilogs uses a cut-down Qwen3 model to squeeze 1GB of AI agent logs to about 69MB on one Nvidia H100.",
+    "category": "models",
+    "image": "https://cdn.mos.cms.futurecdn.net/yYDSHhHhSJkZi4fwtaYDHB-1920-80.jpg",
+    "id": 13
+  },
+  {
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "source": "TechCrunch",
+    "date": "2026-12-18",
+    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "category": "models",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
+    "id": 14
+  },
+  {
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "source": "TechCrunch",
     "date": "2026-12-18",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
-    "id": 1,
-    "featured": true
+    "id": 15
   },
   {
     "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -18,7 +158,237 @@
     "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
-    "id": 2
+    "id": 16
+  },
+  {
+    "title": "The Research Foundations of Frontier AI Models",
+    "url": "https://www.siliconcodesign.com/p/the-foundations-of-scaling-superintelligence",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://www.siliconcodesign.com/p/the-foundations-of-scaling-superintelligence Comments URL: https://news.ycombinator.com/item?id=50954514 Points: 1 # Comments: 0",
+    "category": "hardware",
+    "image": "https://substackcdn.com/image/fetch/$s_!rqMw!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4714:0.5173:1.33!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7e16c2d-beee-4964-91ee-b6a5a6ee16c9_746x547.png",
+    "id": 17
+  },
+  {
+    "title": "SwitchUpCB proves AI can replace therapists",
+    "url": "https://log.switchupcb.com/logs/3379909111486349312__t_master-philosophical-archive-caleb-senza/",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://log.switchupcb.com/logs/3379909111486349312__t_master-philosophical-archive-caleb-senza/ Comments URL: https://news.ycombinator.com/item?id=50954479 Points: 1 # Comments: 2",
+    "category": "tools",
+    "id": 18
+  },
+  {
+    "title": "The Jarring AI Chatbot Safety PSA That Has Parents Talking",
+    "url": "https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html Comments URL: https://news.ycombinator.com/item?id=50954439 Points: 1 # Comments: 0",
+    "category": "research",
+    "id": 19
+  },
+  {
+    "title": "AI-generated opinions: the hidden cost of refutation",
+    "url": "https://slashmisc.dev/posts/ai-generated-opinions-the-hidden-cost-of-refutation/",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://slashmisc.dev/posts/ai-generated-opinions-the-hidden-cost-of-refutation/ Comments URL: https://news.ycombinator.com/item?id=50954353 Points: 1 # Comments: 0",
+    "category": "industry",
+    "id": 20
+  },
+  {
+    "title": "How an LLM Works: Interactive Next-Word Prediction Visualization – Dentro.de/AI",
+    "url": "https://dentro.de/ai/visualizations/next-word-prediction/",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://dentro.de/ai/visualizations/next-word-prediction/ Comments URL: https://news.ycombinator.com/item?id=50954335 Points: 2 # Comments: 0",
+    "category": "models",
+    "image": "https://dentro.de/ai/assets/images/social/visualizations/next-word-prediction/index.png",
+    "id": 21
+  },
+  {
+    "title": "Why I like input controls for pacing AI development",
+    "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development Comments URL: https://news.ycombinator.com/item?id=50954305 Points: 1 # Comments: 0",
+    "category": "industry",
+    "id": 22
+  },
+  {
+    "title": "Creativity, Code and AI by Robert Henke",
+    "url": "https://www.roberthenke.com/interviews/creativity.html",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://www.roberthenke.com/interviews/creativity.html Comments URL: https://news.ycombinator.com/item?id=50954280 Points: 1 # Comments: 1",
+    "category": "industry",
+    "id": 23
+  },
+  {
+    "title": "GPT-Live 1.2 [video]",
+    "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://www.youtube.com/watch?v=gTyzGrtjL8Y Comments URL: https://news.ycombinator.com/item?id=50954271 Points: 1 # Comments: 0",
+    "category": "models",
+    "id": 24
+  },
+  {
+    "title": "The AI Interface Mess",
+    "url": "https://ftrain.com/aboard-the-ai-interface-mess",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://ftrain.com/aboard-the-ai-interface-mess Comments URL: https://news.ycombinator.com/item?id=50954112 Points: 1 # Comments: 1",
+    "category": "industry",
+    "image": "https://ftrain.com/art/uploads/aboard-newsletter/the-ai-interface-mess-header.png",
+    "id": 25
+  },
+  {
+    "title": "Ask HN: What is the point of LICENCE in AI age?",
+    "url": "https://news.ycombinator.com/item?id=50954030",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and le...",
+    "category": "industry",
+    "id": 26
+  },
+  {
+    "title": "AI& Signs Letter of Intent to Join Modular Alliance for Heterogeneous AI Compute",
+    "url": "https://www.modular.com/blog/ai-signs-letter-of-intent-to-join-alliance-program-led-by-modular-to-accelerate-heterogeneous-ai-compute",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://www.modular.com/blog/ai-signs-letter-of-intent-to-join-alliance-program-led-by-modular-to-accelerate-heterogeneous-ai-compute Comments URL: https://news.ycombinator.com/item?id=50...",
+    "category": "industry",
+    "image": "https://cdn.prod.website-files.com/68c9c3107effc2ea46e1a82c/6b2559f32ab000ad54f62015_Modularai.jpeg",
+    "id": 27
+  },
+  {
+    "title": "Mini-infer – Build an LLM inference engine from scratch",
+    "url": "https://github.com/shenli/mini-infer",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://github.com/shenli/mini-infer Comments URL: https://news.ycombinator.com/item?id=50953901 Points: 1 # Comments: 0",
+    "category": "models",
+    "image": "https://opengraph.githubassets.com/fefbd8146a32bc2380398a16fd12bf6b86b1613acb20c41d1f9dc86234b08448/shenli/mini-infer",
+    "id": 28
+  },
+  {
+    "title": "GPT‑Live‑1.2",
+    "url": "https://openai.com/it-IT/index/introducing-gpt-live-1-2/",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://openai.com/it-IT/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953877 Points: 1 # Comments: 0",
+    "category": "models",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+    "id": 29
+  },
+  {
+    "title": "Running GPT-2 in Turbopuffer",
+    "url": "https://puffergpt.alex-jacobs.com",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://puffergpt.alex-jacobs.com Comments URL: https://news.ycombinator.com/item?id=50953596 Points: 2 # Comments: 0",
+    "category": "models",
+    "id": 30
+  },
+  {
+    "title": "Show HN: AI agents pick PCB parts from memory, so I measured which ones",
+    "url": "https://socketindex.com/",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Hi all, It would seem that it won't be long before AI is doing for PCB design what it has been doing for software for some time now. Using a custom simulation of a PCB design harness across a few of t...",
+    "category": "hardware",
+    "image": "https://socketindex.com/og.png",
+    "id": 31
+  },
+  {
+    "title": "Ask HN: If you could put the AI genie back in the bottle would you?",
+    "url": "https://news.ycombinator.com/item?id=50953552",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Comments URL: https://news.ycombinator.com/item?id=50953552 Points: 4 # Comments: 8",
+    "category": "industry",
+    "id": 32
+  },
+  {
+    "title": "Show HN: Theta Organism – registry and Ed25519 signed messaging for AI agents",
+    "url": "https://github.com/mmmcreativemarketingsolutions-hue/theta-organism",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://github.com/mmmcreativemarketingsolutions-hue/theta-organism Comments URL: https://news.ycombinator.com/item?id=50953507 Points: 2 # Comments: 0",
+    "category": "industry",
+    "image": "https://opengraph.githubassets.com/53e7716cc0372013075f22c4de9dde0c053f72acffb307fcd4595f6ed0b5bd37/mmmcreativemarketingsolutions-hue/theta-organism",
+    "id": 33
+  },
+  {
+    "title": "Inkling Interaction: Full-duplex AI that runs background tasks as you talk",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://thinkingmachines.ai/news/inkling-interaction/ Comments URL: https://news.ycombinator.com/item?id=50952940 Points: 2 # Comments: 0",
+    "category": "industry",
+    "image": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+    "id": 34
+  },
+  {
+    "title": "Our sons trusted AI. Now they're dead – BBC News [video]",
+    "url": "https://www.youtube.com/watch?v=DQ9RLPdU9gA",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "summary": "Article URL: https://www.youtube.com/watch?v=DQ9RLPdU9gA Comments URL: https://news.ycombinator.com/item?id=50952927 Points: 2 # Comments: 0",
+    "category": "industry",
+    "id": 35
+  },
+  {
+    "title": "The shocking methane math of the data center boom",
+    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-18",
+    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Develo...",
+    "category": "hardware",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
+    "id": 36
+  },
+  {
+    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "source": "Wired",
+    "date": "2026-12-18",
+    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+    "category": "hardware",
+    "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/191:100/w_1280,c_limit/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
+    "id": 37
+  },
+  {
+    "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+    "source": "Wired",
+    "date": "2026-12-18",
+    "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+    "category": "research",
+    "image": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/191:100/w_1280,c_limit/Duolingo-Mass-Exodus-Business.jpg",
+    "id": 38
+  },
+  {
+    "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+    "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+    "source": "Wired",
+    "date": "2026-12-18",
+    "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+    "category": "industry",
+    "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/191:100/w_1280,c_limit/Get-WIRED-Books-Culture.jpg",
+    "id": 39
+  },
+  {
+    "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+    "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+    "source": "Wired",
+    "date": "2026-12-18",
+    "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
+    "category": "research",
+    "image": "https://media.wired.com/photos/6b24845fa270127231ddec95/191:100/w_1280,c_limit/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg",
+    "id": 40
   },
   {
     "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -27,7 +397,7 @@
     "date": "2026-12-18",
     "summary": "Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so ...",
     "category": "models",
-    "id": 3
+    "id": 41
   },
   {
     "title": "Reliable Activation Steering under Sampling",
@@ -36,7 +406,7 @@
     "date": "2026-12-18",
     "summary": "Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derive...",
     "category": "models",
-    "id": 4
+    "id": 42
   },
   {
     "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
@@ -45,7 +415,7 @@
     "date": "2026-12-18",
     "summary": "AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an ag...",
     "category": "research",
-    "id": 5
+    "id": 43
   },
   {
     "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
@@ -54,7 +424,7 @@
     "date": "2026-12-18",
     "summary": "How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjec...",
     "category": "models",
-    "id": 6
+    "id": 44
   },
   {
     "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
@@ -63,7 +433,7 @@
     "date": "2026-12-18",
     "summary": "Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases th...",
     "category": "models",
-    "id": 7
+    "id": 45
   },
   {
     "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
@@ -72,7 +442,7 @@
     "date": "2026-12-18",
     "summary": "AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive tar...",
     "category": "research",
-    "id": 8
+    "id": 46
   },
   {
     "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
@@ -81,7 +451,7 @@
     "date": "2026-12-18",
     "summary": "A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a...",
     "category": "research",
-    "id": 9
+    "id": 47
   },
   {
     "title": "acumen: optimizing package-specific agentic skills",
@@ -90,7 +460,7 @@
     "date": "2026-12-18",
     "summary": "General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills imp...",
     "category": "models",
-    "id": 10
+    "id": 48
   },
   {
     "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
@@ -99,7 +469,7 @@
     "date": "2026-12-18",
     "summary": "Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model ...",
     "category": "research",
-    "id": 11
+    "id": 49
   },
   {
     "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
@@ -108,348 +478,6 @@
     "date": "2026-12-18",
     "summary": "Generative AI has dramatically lowered the cost of producing content that is internally coherent and semantically plausible, eroding the discriminative signals on which automated fact-checking has his...",
     "category": "models",
-    "id": 12
-  },
-  {
-    "title": "Uncovering the Agentic Cost of Low-Rank Compression",
-    "url": "https://arxiv.org/abs/2612.27611",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to...",
-    "category": "models",
-    "id": 13
-  },
-  {
-    "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
-    "url": "https://arxiv.org/abs/2612.27619",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines. MDO problems with moderate to large numbers of design varia...",
-    "category": "models",
-    "id": 14
-  },
-  {
-    "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
-    "url": "https://arxiv.org/abs/2612.27668",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "As AI coding agents take on more implementation work, the engineer's main task shifts from writing code to specifying behaviour in advance and demonstrating that it was achieved. This report describes...",
-    "category": "models",
-    "id": 15
-  },
-  {
-    "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
-    "url": "https://arxiv.org/abs/2612.27692",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Large language models (LLMs) have enabled automating end-to-end data-science pipelines, yet robust solutions still require aligning modeling choices with the data, the evaluation metrics, and task-spe...",
-    "category": "models",
-    "id": 16
-  },
-  {
-    "title": "Inference Scaling",
-    "url": "https://arxiv.org/abs/2612.27736",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Test-time scaling allocates extra compute at inference to improve complex-task performance. Yet naively scaling parallel samples or response length does not guarantee better outputs: feedback often ar...",
-    "category": "research",
-    "id": 17
-  },
-  {
-    "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
-    "url": "https://arxiv.org/abs/2612.27764",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Smartwatches provide continuous longitudinal measurements of physiological and behavioral health, creating new opportunities for personalized health monitoring. However, translating an individual's an...",
-    "category": "research",
-    "id": 18
-  },
-  {
-    "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
-    "url": "https://arxiv.org/abs/2612.27786",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Floor-plan generation in architecture has focused largely on single-storey houses and apartments. Language-driven generators built for robot navigation have extended it to multi-storey public building...",
-    "category": "models",
-    "id": 19
-  },
-  {
-    "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
-    "url": "https://arxiv.org/abs/2612.27839",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Long-horizon LLM agents increasingly reuse experience from prior interactions to guide later decisions. Prior work has explored conditional guidance, selective reminders, and utility-aware memory sele...",
-    "category": "models",
-    "id": 20
-  },
-  {
-    "title": "Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies",
-    "url": "https://arxiv.org/abs/2612.27871",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Flow-matching vision-language-action (VLA) policies generate actions through a solver trajectory, repeatedly evaluating a conditional velocity field at its intermediate states. This raises a fundament...",
-    "category": "research",
-    "id": 21
-  },
-  {
-    "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
-    "url": "https://arxiv.org/abs/2612.27884",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Mobile graphical user interface (GUI) agents can now directly operate phone interfaces to authorize, pay, and publish content, and the coupled content-safety and action risks they intro?duce exceed th...",
-    "category": "models",
-    "id": 22
-  },
-  {
-    "title": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
-    "url": "https://arxiv.org/abs/2612.27911",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Artificial intelligence (AI) can now design crystals, plan syntheses, and run robotic experiments. Yet progress is still judged by accuracy and leaderboard rank, which do not show whether a new materi...",
-    "category": "models",
-    "id": 23
-  },
-  {
-    "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
-    "url": "https://arxiv.org/abs/2612.27944",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Frontier VLMs are increasingly capable of decision making for robotics, offering a promising foundation for agentic navigation across tasks such as instruction following, object search, and locating a...",
-    "category": "models",
-    "id": 24
-  },
-  {
-    "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
-    "url": "https://arxiv.org/abs/2612.27947",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The ...",
-    "category": "research",
-    "id": 25
-  },
-  {
-    "title": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
-    "url": "https://arxiv.org/abs/2612.27948",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "We evaluate post-incident rules for coding agents on three layers (compliance, transfer, judge reliability), a framework synthesised after two preregistered studies (OSF 5grnt, bc5fd), not itself prer...",
-    "category": "models",
-    "id": 26
-  },
-  {
-    "title": "Forging Obstacles into Reasoning via Guided Exploration",
-    "url": "https://arxiv.org/abs/2612.27975",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Group Relative Policy Optimization (GRPO) loses its learning signal on all-incorrect groups be- cause every attempt receives the same reward. Yet 89.1% of the failed prefixes we audited contain enough...",
-    "category": "research",
-    "id": 27
-  },
-  {
-    "title": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
-    "url": "https://arxiv.org/abs/2612.27983",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Smartphones, laptops, and embedded GPUs run LLM inference alongside other applications, including games, cameras, and computer vision pipelines, all of which compete for compute, memory, and thermal h...",
-    "category": "models",
-    "id": 28
-  },
-  {
-    "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
-    "url": "https://arxiv.org/abs/2612.27996",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "A developer driving a coding agent such as Claude Code from many terminals has dozens of long-lived sessions, each a JavaScript-runtime process that is rarely busy. We report a deployed design that ma...",
-    "category": "hardware",
-    "id": 29
-  },
-  {
-    "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-    "url": "https://arxiv.org/abs/2612.28044",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting exec...",
-    "category": "research",
-    "id": 30
-  },
-  {
-    "title": "Better Than a Perfect Match? When Soft-DTW Divergences Reward Distortion",
-    "url": "https://arxiv.org/abs/2612.28056",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Soft-DTW divergences were introduced to tolerate temporal misalignment while ensuring that exact matches receive the lowest loss. Here, we show that both the ordinary and sharp divergences can instead...",
-    "category": "research",
-    "id": 31
-  },
-  {
-    "title": "Do LLMs Need a Domain? Learning Action Models for Generalized Planning",
-    "url": "https://arxiv.org/abs/2612.28069",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "In generalized planning, one program generates plans for many instances in a domain. Prior work shows that large language models (LLMs) can synthesize such programs from a few training problems and a ...",
-    "category": "models",
-    "id": 32
-  },
-  {
-    "title": "Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference",
-    "url": "https://arxiv.org/abs/2612.28082",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Diffusion-based vision-language-action (VLA) models incur substantial computation and data movement during iterative action generation, challenging real-time robot control. Identifying reusable comput...",
-    "category": "models",
-    "id": 33
-  },
-  {
-    "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-    "url": "https://arxiv.org/abs/2612.28106",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-fac...",
-    "category": "research",
-    "id": 34
-  },
-  {
-    "title": "Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations",
-    "url": "https://arxiv.org/abs/2612.28115",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Conversational validity is non-monotonic: a later utterance can invalidate an earlier commitment. Candidate-local retrieval support moves the other way, since extending the history cannot lower a stor...",
-    "category": "models",
-    "id": 35
-  },
-  {
-    "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
-    "url": "https://arxiv.org/abs/2612.28117",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Despite significant advances in reasoning capabilities, large language models (LLMs) still struggle to reason over heterogeneous multi-source telemetry streams and integrate diagnostic evidence across...",
-    "category": "research",
-    "id": 36
-  },
-  {
-    "title": "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems",
-    "url": "https://arxiv.org/abs/2612.28144",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Agent memory systems consolidate information from many sources into one persistent store that an agent later consults when answering. However, consolidation also makes revocation hard. Most memory sys...",
-    "category": "hardware",
-    "id": 37
-  },
-  {
-    "title": "WeLA: Everything as Evidence for Local Personal Agents",
-    "url": "https://arxiv.org/abs/2612.28175",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Long-term personal data offers rich opportunities for personalized assistance, yet trustworthy local analysis remains difficult: relevant evidence is scattered across heterogeneous sources and timelin...",
-    "category": "research",
-    "id": 38
-  },
-  {
-    "title": "FlexNM: Adaptive Sparse Planes for Semi-structured LLM Compression",
-    "url": "https://arxiv.org/abs/2612.28182",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Large language models incur substantial storage and computational costs. Semi-structured N:Msparsity offers an effective trade-off between compression and efficient execution, yet most existing traini...",
-    "category": "models",
-    "id": 39
-  },
-  {
-    "title": "Composable and Exact Context Parallelism for Million-Token LLM Training",
-    "url": "https://arxiv.org/abs/2612.28227",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Training large language models on sequences of one million tokens is now routine, but the blocks that process them are not: a single model may alternate between softmax attention, block-sparse attenti...",
-    "category": "models",
-    "id": 40
-  },
-  {
-    "title": "Teach What the Student Can Execute: Executable Privileged Distillation for Multi-Turn Whole-Slide Agents",
-    "url": "https://arxiv.org/abs/2612.28253",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Whole-slide diagnosis is a long-horizon, partially observable decision process: the reader decides where to look and at which magnification, what each field shows, and what to report. On-policy distil...",
-    "category": "models",
-    "id": 41
-  },
-  {
-    "title": "LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding",
-    "url": "https://arxiv.org/abs/2612.28261",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Self-speculative decoding accelerates LLM inference by using a lightweight draft model for generation and a target model for verification, where the draft model is constructed by a subset of the targe...",
-    "category": "models",
-    "id": 42
-  },
-  {
-    "title": "IIT Patna at \"ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026\"",
-    "url": "https://arxiv.org/abs/2612.28273",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "The competition \"Beyond Visible Spectrum: AI for Agriculture 2026\" focused on leveraging multimodal and multispectral remote sensing data for automated crop disease recognition. We participated in bot...",
-    "category": "models",
-    "id": 43
-  },
-  {
-    "title": "Rule-based decision support for empiric antibiotic prescribing: a proof-of-concept study of explicit recommendation boundaries",
-    "url": "https://arxiv.org/abs/2612.28283",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Translating antibiotic prescribing guidelines into automated decision support requires defining when recommendations should be issued or withheld. This study examined explicit recommendation boundarie...",
-    "category": "research",
-    "id": 44
-  },
-  {
-    "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
-    "url": "https://arxiv.org/abs/2612.28288",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Large language models (LLMs) are becoming central tools in scientific discovery. We present a chemically grounded agentic nuclear magnetic resonance (NMR) elucidation pipeline that assigns molecular c...",
-    "category": "models",
-    "id": 45
-  },
-  {
-    "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
-    "url": "https://arxiv.org/abs/2612.28290",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence su...",
-    "category": "industry",
-    "id": 46
-  },
-  {
-    "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
-    "url": "https://arxiv.org/abs/2612.28293",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Game development is a continual process of building interacting gameplay mechanics while keeping their program logic, runtime behavior, and visual feedback consistent. As design requirements evolve, m...",
-    "category": "models",
-    "id": 47
-  },
-  {
-    "title": "Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer's Disease Classification",
-    "url": "https://arxiv.org/abs/2612.28298",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Foundation models (FMs) are trained to learn generalizable features that can be adapted to downstream tasks with limited labeled data. However, their features may encode cohort-specific information th...",
-    "category": "models",
-    "id": 48
-  },
-  {
-    "title": "Mid-level visual statistics, not semantic embeddings, are the right target for EEG image retrieval",
-    "url": "https://arxiv.org/abs/2612.28299",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Decoding which image a person is viewing from their EEG is normally posed as aligning the neural response to the embedding of a pretrained vision model, almost always a semantic one such as CLIP. The ...",
-    "category": "research",
-    "id": 49
-  },
-  {
-    "title": "SmartInvest: Multi-view Enterprise Ranking and LLM-Assisted Investment Analysis",
-    "url": "https://arxiv.org/abs/2612.28321",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-18",
-    "summary": "Identifying promising investment targets from regional enterprise databases is difficult: company features are multi-source, incomplete, and too numerous for exhaustive manual review. We present Smart...",
-    "category": "industry",
     "id": 50
   }
 ]
