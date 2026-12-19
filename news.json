@@ -1,5 +1,76 @@
 [
   {
+    "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
+    "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+    "source": "Tom's Hardware",
+    "date": "2026-12-19",
+    "summary": "Unitcom introduced the Memory Re line of gaming PCs, which paired an AMD Ryzen 7 5700X CPU with a single refurbished 16GB DDR4-3200 memory module.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/gFRiUEY6TqpGUqf35kYEM3-1920-80.png",
+    "id": 1,
+    "featured": true
+  },
+  {
+    "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+    "source": "Tom's Hardware",
+    "date": "2026-12-19",
+    "summary": "Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP-1920-80.jpg",
+    "id": 2
+  },
+  {
+    "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+    "source": "Tom's Hardware",
+    "date": "2026-12-19",
+    "summary": "Tesla's semiconductor R&D facility will be larger than the Albany NanoTech R&D complex and is set to cost $8 billion, according to a report.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/XSmGCAUBerwsBhZgUEkxS-1920-80.jpg",
+    "id": 3
+  },
+  {
+    "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
+    "url": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
+    "source": "Tom's Hardware",
+    "date": "2026-12-19",
+    "summary": "TrashBench carved out the internals of an old AC outdoor unit and put an Intel Core i9-14900K and RTX 3080 inside.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/pvzufZSS2FjVzMwqvVR3x8-1920-80.png",
+    "id": 4
+  },
+  {
+    "title": "PBS station recovers 50 terabytes of 70-year-old TV archives after cloud provider went under",
+    "url": "https://www.tomshardware.com/software/cloud-storage/pbs-station-recovers-50-terabytes-of-70-year-old-tv-archives-after-cloud-provider-went-under-court-ordered-iron-mountain-to-cooperate-but-station-had-to-pay-overdue-storage-fees",
+    "source": "Tom's Hardware",
+    "date": "2026-12-19",
+    "summary": "Nine PBS has recovered its TV archive after suing Iron Mountain over data stranded when cloud vendor Open Source Storage shut down.",
+    "category": "research",
+    "image": "https://cdn.mos.cms.futurecdn.net/WVMd7mn5YGPzvTTh9MpPa7-1920-80.jpg",
+    "id": 5
+  },
+  {
+    "title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+    "source": "Tom's Hardware",
+    "date": "2026-12-19",
+    "summary": "The largest self-storage operator in the U.S. partnered with Microsoft to convert 347 of its sites into tiny data centers.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/NCKtQyLs79qmMgEAzANqp3-1920-80.png",
+    "id": 6
+  },
+  {
+    "title": "Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs",
+    "url": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
+    "source": "Tom's Hardware",
+    "date": "2026-12-19",
+    "summary": "The new open-source tool, called UnhobbleX, unlocks multi-threaded CPU support for classic PhysX PC games. It gives gamers on AMD and Intel systems the opportunity to play titles like Batman: Arkham A...",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/e7iTAiyvXRQXVZxbXASskX-1920-80.jpg",
+    "id": 7
+  },
+  {
     "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
     "url": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
     "source": "Tom's Hardware",
@@ -7,201 +78,7 @@
     "summary": "A free GitHub tool gets Nvidia GeForce laptop GPUs stuck at 210 MHz boosting again by working around false power readings.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/8TyBkdx4D7DUPLWjQRsSRC-1920-80.jpg",
-    "id": 1,
-    "featured": true
-  },
-  {
-    "title": "Defensive Public Domain – a solution against AI slop to protect PD?",
-    "url": "https://github.com/WindowxDeveloper/Defensive-Public-Domain-Licence/blob/main/Defensive%20Public%20Domain%20.txt",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://github.com/WindowxDeveloper/Defensive-Public-Domain-Licence/blob/main/Defensive%20Public%20Domain%20.txt Comments URL: https://news.ycombinator.com/item?id=50963954 Points: 2 # Co...",
-    "category": "tools",
-    "image": "https://opengraph.githubassets.com/512dd8e9c25b4b45f165c7a9477442590db34c4c66334882795aaf67f47f7757/WindowxDeveloper/Defensive-Public-Domain-Licence",
-    "id": 2
-  },
-  {
-    "title": "Show HN: Ottu – a Mac clipboard manager that redacts secrets pasted into AI apps",
-    "url": "https://aruvisoft.in/ottu",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://aruvisoft.in/ottu Comments URL: https://news.ycombinator.com/item?id=50963882 Points: 1 # Comments: 0",
-    "category": "tools",
-    "image": "https://aruvisoft.in/assets/og-image.png?v=3bc3752b",
-    "id": 3
-  },
-  {
-    "title": "Agent-Crash-Test: Dockerized UI Sandboxes for Browser AI Agents",
-    "url": "https://github.com/halimasayed-ops/agent-crash-test",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://github.com/halimasayed-ops/agent-crash-test Comments URL: https://news.ycombinator.com/item?id=50963786 Points: 1 # Comments: 0",
-    "category": "industry",
-    "image": "https://opengraph.githubassets.com/f0b419719c5b49287ff953ecf256bcf58a35fcbc25d4de880b3d060892dc51d0/halimasayed-ops/agent-crash-test",
-    "id": 4
-  },
-  {
-    "title": "U.S. Bankers 'Rattled' by Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
-    "url": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089 Comments URL: https://news.ycombinator.com/item?id=50963749 Points: 5 # Comments...",
-    "category": "industry",
-    "image": "https://gizmodo.com/app/uploads/2026/11/chase-bank-1200x675.jpg",
-    "id": 5
-  },
-  {
-    "title": "Commit or die: durable AI agents that survive restarts",
-    "url": "https://folk.software/blog/commit-or-die",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://folk.software/blog/commit-or-die Comments URL: https://news.ycombinator.com/item?id=50963705 Points: 2 # Comments: 0",
-    "category": "industry",
-    "image": "https://folk.software/blog/commit-or-die/cover.png",
-    "id": 6
-  },
-  {
-    "title": "Octorun: Run in AI agents in cloud on your hardware",
-    "url": "https://news.ycombinator.com/item?id=50963686",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Comments URL: https://news.ycombinator.com/item?id=50963686 Points: 2 # Comments: 0",
-    "category": "industry",
-    "id": 7
-  },
-  {
-    "title": "Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver",
-    "url": "https://github.com/elreco/opendive",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://github.com/elreco/opendive Comments URL: https://news.ycombinator.com/item?id=50963623 Points: 1 # Comments: 0",
-    "category": "tools",
-    "image": "https://repository-images.githubusercontent.com/1499141434/4d7efd3c-8c84-4fb4-bfe2-785ebcd86b99",
     "id": 8
-  },
-  {
-    "title": "In a future where content could be \"perfectly\" AI generated, how would we cope?",
-    "url": "https://news.ycombinator.com/item?id=50963622",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "We are not quite there yet. But AI is coming for everything digital. For some stuff, in a sense it matter s little. Code written by AI can still be judged on its fitness for purpose. But how would we ...",
-    "category": "industry",
-    "id": 9
-  },
-  {
-    "title": "The flow, not the headline: point-in-time LLM sentiment and crypto returns",
-    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7669918",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7669918 Comments URL: https://news.ycombinator.com/item?id=50963578 Points: 1 # Comments: 0",
-    "category": "models",
-    "id": 10
-  },
-  {
-    "title": "Eternego – an AI that learns how you work and works that way",
-    "url": "https://eternego.ai",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://eternego.ai Comments URL: https://news.ycombinator.com/item?id=50963539 Points: 1 # Comments: 3",
-    "category": "industry",
-    "image": "https://eternego.ai/assets/figure-by-water.jpg",
-    "id": 11
-  },
-  {
-    "title": "Ask HN: Position of AI use disclosure text",
-    "url": "https://news.ycombinator.com/item?id=50963535",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Hello! (This post was made without AI.) Isn't common sense to disclose the use of AI at the start of a post, not at the end?! Comments URL: https://news.ycombinator.com/item?id=50963535 Points: 1 # Co...",
-    "category": "industry",
-    "id": 12
-  },
-  {
-    "title": "Show HN: Synapse-1 - 28B LLM in 96MB flat O(1) working memory",
-    "url": "https://huggingface.co/SYEDSHAAZ/Synapse-1-28B",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://huggingface.co/SYEDSHAAZ/Synapse-1-28B Comments URL: https://news.ycombinator.com/item?id=50963481 Points: 1 # Comments: 0",
-    "category": "models",
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/SYEDSHAAZ/Synapse-1-28B.png",
-    "id": 13
-  },
-  {
-    "title": "Show HN: Ctrl+Why – see why a line of code exists before an AI agent deletes it",
-    "url": "https://ctrlwhy.web.app",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://ctrlwhy.web.app Comments URL: https://news.ycombinator.com/item?id=50963479 Points: 1 # Comments: 0",
-    "category": "industry",
-    "image": "https://ctrlwhy.web.app/img/og.jpg",
-    "id": 14
-  },
-  {
-    "title": "Escalating Battle Against AI Deepfakes Mandates Smart Streaming Decisions",
-    "url": "https://www.red5.net/blog/escalating-battle-against-ai-deepfakes-mandates-smart-streaming-decisions/",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://www.red5.net/blog/escalating-battle-against-ai-deepfakes-mandates-smart-streaming-decisions/ Comments URL: https://news.ycombinator.com/item?id=50963460 Points: 1 # Comments: 0",
-    "category": "industry",
-    "image": "https://www.red5.net/wp-content/uploads/2026/09/Escalating-Battle-against-AI-Deepfakes-Mandates-Smart-Streaming-Decisions.png",
-    "id": 15
-  },
-  {
-    "title": "Elad GIL: AI 10x in 2027",
-    "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://blog.eladgil.com/p/ai-10x-in-2027 Comments URL: https://news.ycombinator.com/item?id=50963391 Points: 1 # Comments: 0",
-    "category": "industry",
-    "image": "https://substackcdn.com/image/fetch/$s_!vw9q!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f780e9c-1a0b-490b-aaa8-5d6f6b075dc5_1408x1408.jpeg",
-    "id": 16
-  },
-  {
-    "title": "Anthropic expands Claude safeguards on AI research",
-    "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50963093 Points: 3 # Comment...",
-    "category": "models",
-    "id": 17
-  },
-  {
-    "title": "Show HN: Control AI agents on your Mac with iPhone",
-    "url": "https://www.macremote.io",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "I had enough of waiting for agents to finish running on my laptop before I head out with my laptop. Got myself a Mac mini and built this to control it with both my Macbook and iPhone on the go. Starte...",
-    "category": "industry",
-    "image": "https://www.macremote.io/opengraph-image",
-    "id": 18
-  },
-  {
-    "title": "Ask HN: LLM are quite good at producing short technical \"war stories\" fiction",
-    "url": "https://news.ycombinator.com/item?id=50962878",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "LLMs are super competent coder and can do some prose, that fact combined make them good warstories teller. I was fascinated by stories such as the Randar/Nocom exploit in warcraft, the adventure of th...",
-    "category": "models",
-    "id": 19
-  },
-  {
-    "title": "Show HN: Measuring AI in stock photo search with two result counts",
-    "url": "https://github.com/inoion/synthetic-stock-index",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://github.com/inoion/synthetic-stock-index Comments URL: https://news.ycombinator.com/item?id=50962740 Points: 2 # Comments: 0",
-    "category": "industry",
-    "image": "https://opengraph.githubassets.com/0b665184e8efefc3cc16ba6afcc0f689201e3c44c33830b2bd3177e6885e6471/inoion/synthetic-stock-index",
-    "id": 20
-  },
-  {
-    "title": "Young people fear AI is taking their jobs. Evidence suggests they're right",
-    "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-    "source": "Hacker News",
-    "date": "2026-12-19",
-    "summary": "Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=5...",
-    "category": "industry",
-    "id": 21
   },
   {
     "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
@@ -211,7 +88,7 @@
     "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
     "category": "industry",
     "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/191:100/w_1280,c_limit/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
-    "id": 22
+    "id": 9
   },
   {
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -221,7 +98,7 @@
     "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
     "category": "hardware",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
-    "id": 23
+    "id": 10
   },
   {
     "title": "How we built Intelligent UI in ChatGPT",
@@ -231,7 +108,7 @@
     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
     "category": "hardware",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
-    "id": 24
+    "id": 11
   },
   {
     "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -241,7 +118,7 @@
     "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
     "category": "models",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-    "id": 25
+    "id": 12
   },
   {
     "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
@@ -251,7 +128,7 @@
     "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
     "category": "research",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
-    "id": 26
+    "id": 13
   },
   {
     "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
@@ -261,7 +138,7 @@
     "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
     "category": "models",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
-    "id": 27
+    "id": 14
   },
   {
     "title": "Market beyond your means",
@@ -271,7 +148,7 @@
     "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
     "category": "models",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
-    "id": 28
+    "id": 15
   },
   {
     "title": "From better models to faster inference with Etched",
@@ -281,7 +158,7 @@
     "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
     "category": "hardware",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
-    "id": 29
+    "id": 16
   },
   {
     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -291,7 +168,7 @@
     "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
     "category": "research",
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
-    "id": 30
+    "id": 17
   },
   {
     "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
@@ -301,7 +178,7 @@
     "summary": "A Valve developer working on AMD drivers has released an update allowing old, low-VRAM GPUs to make better use of their limited resources.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/JAxh3M34PTunu2qFFY8jP7-1920-80.jpg",
-    "id": 31
+    "id": 18
   },
   {
     "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
@@ -311,7 +188,7 @@
     "summary": "Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound like it's good news for AI buyers.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/DHmiBDE6X7D5zmazQqdPfG-1920-80.jpg",
-    "id": 32
+    "id": 19
   },
   {
     "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
@@ -321,7 +198,7 @@
     "summary": "Nvidia board members started talking to the Trump administration the day after Jensen Huang resigned as CEO and had no obvious replacement in mind.",
     "category": "industry",
     "image": "https://cdn.mos.cms.futurecdn.net/vdXJTrKjdyB8ZSWQCwqEaV-1920-80.jpg",
-    "id": 33
+    "id": 20
   },
   {
     "title": "For the first time in 7 years, research teams unlock new superconductivity record",
@@ -331,7 +208,7 @@
     "summary": "Three research groups from China and Germany achieved the onset of superconductivity at around 26.6 deg F, but required a pressure of 2 million ATM.",
     "category": "research",
     "image": "https://cdn.mos.cms.futurecdn.net/fGhE3CKXrAvnY8HtsAMUi-1920-80.png",
-    "id": 34
+    "id": 21
   },
   {
     "title": "AMD’s 22-core ‘Medusa Point’ APU surfaces with Radeon 960M graphics",
@@ -341,7 +218,7 @@
     "summary": "AMD's next-generation mobile processor could combine a 10-core Zen 6 APU with a 12-core chiplet, while retaining RDNA 3.5 integrated graphics.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/9RbcgLQz2F5o3E3DkoVzeG-1920-80.jpg",
-    "id": 35
+    "id": 22
   },
   {
     "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
@@ -351,7 +228,7 @@
     "summary": "Closed-loop chip cooling could reduce on-site data center water consumption to near-zero, but it doesn't address off-site water usage, which constitutes the bulk of critics' concerns. Power plants and...",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/vp9ChMgbsivtLzRbj9epB9-1920-80.jpg",
-    "id": 36
+    "id": 23
   },
   {
     "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap",
@@ -361,7 +238,7 @@
     "summary": "Strix Halo’s widespread availability hasn’t translated to dominance among local AI trailblazers. The ongoing problem for AMD’s local AI ambitions isn't the adoption of its hardware. The problem runs d...",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/gouCtmSHKJJLP8CP9BpbQ3-1920-80.jpg",
-    "id": 37
+    "id": 24
   },
   {
     "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
@@ -371,7 +248,7 @@
     "summary": "Nvidia is seeking to lend servers to data center providers instead of selling them to adopt a new business model and lower the risk of hardware smuggling to China.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/iaLn9eep6ryDrWj6V9zkb9-1920-80.jpg",
-    "id": 38
+    "id": 25
   },
   {
     "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
@@ -381,7 +258,7 @@
     "summary": "The Chinese tech giant is asking some of its customers to bring their own HBM chips for the Huawei AI chips they're buying, but domestic supply remains constrained.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/GgPdYEHgr4MXhF4VFT3HtR-1920-80.png",
-    "id": 39
+    "id": 26
   },
   {
     "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments",
@@ -391,7 +268,7 @@
     "summary": "Demand from Chinese hyperscalers for 3D NAND and DRAM is getting weaker as CXMT and YMTC are ramping up production. But could this lower memory prices in China?",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/7xYnxUZcYTW9m5r62TLgaG-1920-80.jpg",
-    "id": 40
+    "id": 27
   },
   {
     "title": "Researchers use AI to piece together a millennia-old Babylonian text",
@@ -401,7 +278,7 @@
     "summary": "Professors have used AI models to dig deeper into history, uncovering an additional 20 percent of an epic about the destruction of Babylonia.",
     "category": "research",
     "image": "https://cdn.mos.cms.futurecdn.net/MCdbCWAkZsh8cJS3UToZik-1920-80.jpg",
-    "id": 41
+    "id": 28
   },
   {
     "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
@@ -411,7 +288,7 @@
     "summary": "Mistral 5 Flash and Nano, pretrained with Nvidia, score 40.4 and 35.6 on Artificial Analysis’ index, and Nano runs on one H100.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/Wf6LrQaoRGXsY22mUspKSS-1920-80.jpg",
-    "id": 42
+    "id": 29
   },
   {
     "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
@@ -421,7 +298,7 @@
     "summary": "Multiple members of the Nvidia board and its general counsel, Tim Teter, have been invited to the U.S. Senate Banking Committee to give public testimony on AI chip smuggling.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/xvsSkBmSjmjPCPZkKa3aUi-1920-80.jpg",
-    "id": 43
+    "id": 30
   },
   {
     "title": "Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM",
@@ -431,7 +308,7 @@
     "summary": "Open-source ilogs uses a cut-down Qwen3 model to squeeze 1GB of AI agent logs to about 69MB on one Nvidia H100.",
     "category": "models",
     "image": "https://cdn.mos.cms.futurecdn.net/yYDSHhHhSJkZi4fwtaYDHB-1920-80.jpg",
-    "id": 44
+    "id": 31
   },
   {
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -441,7 +318,7 @@
     "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
-    "id": 45
+    "id": 32
   },
   {
     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -451,7 +328,7 @@
     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
     "category": "tools",
     "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
-    "id": 46
+    "id": 33
   },
   {
     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -461,7 +338,7 @@
     "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode...",
     "category": "research",
     "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
-    "id": 47
+    "id": 34
   },
   {
     "title": "OpenAI adds live video chat to ChatGPT",
@@ -471,7 +348,7 @@
     "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
     "category": "models",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
-    "id": 48
+    "id": 35
   },
   {
     "title": "Thinking Machines launches its real-time AI model in limited preview",
@@ -481,7 +358,7 @@
     "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
-    "id": 49
+    "id": 36
   },
   {
     "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -491,6 +368,136 @@
     "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
+    "id": 37
+  },
+  {
+    "title": "The shocking methane math of the data center boom",
+    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-18",
+    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Develo...",
+    "category": "hardware",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
+    "id": 38
+  },
+  {
+    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "source": "Wired",
+    "date": "2026-12-18",
+    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+    "category": "hardware",
+    "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/191:100/w_1280,c_limit/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
+    "id": 39
+  },
+  {
+    "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+    "source": "Wired",
+    "date": "2026-12-18",
+    "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+    "category": "research",
+    "image": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/191:100/w_1280,c_limit/Duolingo-Mass-Exodus-Business.jpg",
+    "id": 40
+  },
+  {
+    "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+    "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+    "source": "Wired",
+    "date": "2026-12-18",
+    "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+    "category": "industry",
+    "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/191:100/w_1280,c_limit/Get-WIRED-Books-Culture.jpg",
+    "id": 41
+  },
+  {
+    "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+    "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+    "source": "Wired",
+    "date": "2026-12-18",
+    "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
+    "category": "research",
+    "image": "https://media.wired.com/photos/6b24845fa270127231ddec95/191:100/w_1280,c_limit/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg",
+    "id": 42
+  },
+  {
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "source": "Hugging Face Blog",
+    "date": "2026-12-18",
+    "summary": "",
+    "category": "models",
+    "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+    "id": 43
+  },
+  {
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "source": "OpenAI Blog",
+    "date": "2026-12-17",
+    "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "category": "models",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+    "id": 44
+  },
+  {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI Blog",
+    "date": "2026-12-17",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "category": "models",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+    "id": 45
+  },
+  {
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "source": "Google AI Blog",
+    "date": "2026-12-17",
+    "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+    "category": "models",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
+    "id": 46
+  },
+  {
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "source": "Google AI Blog",
+    "date": "2026-12-17",
+    "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+    "category": "hardware",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
+    "id": 47
+  },
+  {
+    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+    "source": "NVIDIA Blog",
+    "date": "2026-12-17",
+    "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI mo...",
+    "category": "hardware",
+    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
+    "id": 48
+  },
+  {
+    "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
+    "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+    "source": "Tom's Hardware",
+    "date": "2026-12-17",
+    "summary": "He also partially put the blame of export control failures to other members of the Trump administration.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/ctXCGi8ozHNWRCsxB5feKf-1920-80.png",
+    "id": 49
+  },
+  {
+    "title": "Micron announces $25 billion HBM packaging facility in New York state",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+    "source": "Tom's Hardware",
+    "date": "2026-12-17",
+    "summary": "This site is located less than 50 miles from the $100 billion 'megafab' Micron is building in Clay, New York.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/cNodKFqUP7AKiserXW6p4T-1920-80.png",
     "id": 50
   }
 ]
