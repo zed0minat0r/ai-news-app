@@ -1,64 +1,144 @@
 [
   {
-    "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI Blog",
+    "date": "2026-12-22",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "category": "models",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+    "id": 1,
+    "featured": true
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI Blog",
+    "date": "2026-12-22",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "category": "research",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+    "id": 2
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI Blog",
+    "date": "2026-12-22",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "category": "industry",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+    "id": 3
+  },
+  {
+    "title": "$8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit — group also tried to steal $5.2 million of gear from Chicago warehouses, but failed",
+    "url": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
+    "source": "Tom's Hardware",
+    "date": "2026-12-22",
+    "summary": "A group of 15 people has been indicted on multiple charges, including conspiracy, after they were alleged to have stolen over $8 million in computer components, including GPUs, from warehouses in Cali...",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/v5x6nQVMgNVrxdV9ubtnPS-1920-80.jpg",
+    "id": 4
+  },
+  {
+    "title": "G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
+    "url": "https://www.tomshardware.com/pc-components/ram/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review",
+    "source": "Tom's Hardware",
+    "date": "2026-12-22",
+    "summary": "Tuned EXPO ULL sub-timings make the G.Skill Flare X5X DDR5-6000 C36 one of the fastest memory kits on the Ryzen platform.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/7MJEKMfU7pStky3PNg2aiW-1920-80.jpg",
+    "id": 5
+  },
+  {
+    "title": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning",
+    "source": "Tom's Hardware",
+    "date": "2026-12-22",
+    "summary": "The browser attack uses JavaScript to observe and identify delay patterns in GPU task completion. A machine learning model then correlates these patterns with specific websites, or even specific YouTu...",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/YFFrf4eYE3Q6QpkEfGBua5-1920-80.jpg",
+    "id": 6
+  },
+  {
+    "title": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
+    "url": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant",
+    "source": "Tom's Hardware",
+    "date": "2026-12-22",
+    "summary": "Linux 7.5's new kernel patch addresses a years-long issue where USB 3.0 flash drives mounted with FAT32 could have their write speeds halved. The fix, which provides a window into how AI-assisted work...",
+    "category": "industry",
+    "image": "https://cdn.mos.cms.futurecdn.net/wsenVePzWYxwm5o7q2Yeza-1920-80.jpg",
+    "id": 7
+  },
+  {
+    "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+    "source": "Tom's Hardware",
+    "date": "2026-12-22",
+    "summary": "Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export controls and import restrictions could complicate Intel's plans.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/EHBDowzSyUhefjVDkxcdH6-1920-80.jpg",
+    "id": 8
+  },
+  {
+    "title": "Save $750 on the Asus V16 at Best Buy",
+    "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-usd750-on-the-asus-v16-at-best-buy-this-affordable-entry-level-gaming-laptop-comes-with-a-large-144hz-16-inch-display-and-rtx-5050-graphics",
+    "source": "Tom's Hardware",
+    "date": "2026-12-22",
+    "summary": "Asus' entry-level V16 gaming laptop with an Nvidia RTX 5050 GPU is now under $900",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/qX53QShMH4DRnqvJsPd3DK-1920-80.jpg",
+    "id": 9
+  },
+  {
+    "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
     "source": "Tom's Hardware",
     "date": "2026-12-22",
     "summary": "Shipments of custom AI accelerators from hyperscalers set to surpass shipments of AI GPUs from AMD and Nvidia in 2027, according to DigiTimes Research.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/SJwcUNbmofFcDsiP5VBd6Y-1920-80.png",
-    "id": 1,
-    "featured": true
+    "id": 10
   },
   {
-    "title": "ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk",
+    "title": "ASML and EU condemn new US bans on chipmaking equipment for China",
     "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
     "source": "Tom's Hardware",
     "date": "2026-12-22",
     "summary": "ASML and EU criticize U.S. MATCH Act, warn that it could accelerate development of Chinese immersion DUV lithography and harm economic security.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/QMLzVZBPEqC8doXWaRfWN5-1920-80.jpg",
-    "id": 2
+    "id": 11
   },
   {
-    "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal",
+    "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers",
     "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
     "source": "Tom's Hardware",
     "date": "2026-12-22",
     "summary": "The deal looks at the feasibility of deploying SMRs to add up to 960 megawatts of capacity to Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/rfdzpRBw8X89iptzBUUspU-1920-80.png",
-    "id": 3
+    "id": 12
   },
   {
-    "title": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks",
+    "title": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks",
     "source": "Tom's Hardware",
     "date": "2026-12-22",
     "summary": "Anthropic says one of its internal AI agent teams asked another agent for permission 61,435 times in a single day.",
     "category": "research",
     "image": "https://cdn.mos.cms.futurecdn.net/yDkboxynzykzi5rN28uj4A-1920-80.jpg",
-    "id": 4
+    "id": 13
   },
   {
-    "title": "Decoy hard drive stuffed with a GPS tracker and encrypted 4K MrBeast videos unmasks suspected Chinese operatives — five-month sting unravels months-long Signal tip line hijack",
+    "title": "Decoy hard drive stuffed with a GPS tracker and encrypted 4K MrBeast videos unmasks suspected Chinese operatives",
     "url": "https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack",
     "source": "Tom's Hardware",
     "date": "2026-12-22",
     "summary": "Chinese intelligence operatives allegedly hijacked The Intercept’s confidential Signal tip line for months via a username vulnerability to steal U.S. intelligence secrets, according to a five-month co...",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/G32SEkp7Z3oUCZMotMwLNk-1920-80.jpg",
-    "id": 5
-  },
-  {
-    "title": "New open-source tool revives searching the shuttered Anna's Archive — Swarmholler packs 11.86 million records into 1.71 GiB, draws AI-coding scrutiny",
-    "url": "https://www.tomshardware.com/software/applications/new-open-source-tool-revives-searching-the-shuttered-annas-archive-swarmholler-packs-11-86-million-records-into-1-71-gib-draws-ai-coding-scrutiny",
-    "source": "Tom's Hardware",
-    "date": "2026-12-22",
-    "summary": "Swarmholler is an open-source tool that allows users to search the now-dead Anna's Archive for any files that might still be on the web.",
-    "category": "tools",
-    "image": "https://cdn.mos.cms.futurecdn.net/2dquruhdduY7NVfX5snh9U-1920-80.jpg",
-    "id": 6
+    "id": 14
   },
   {
     "title": "Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699",
@@ -68,17 +148,47 @@
     "summary": "You can save $300 on this RTX 5060 gaming PC from Newegg's ABS brand, with an exclusive Intel CPU, 32GB DDR5 and a 1TB SSD for $1,699.99.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/eyXhp4AVsUr7tT8An4wfgP-1920-80.png",
-    "id": 7
+    "id": 15
   },
   {
-    "title": "Congress unanimously passes three-bill China AI chip crackdown — package targets ASML chipmaking tools, adds smuggling safeguards, and curbs Trump's license power",
+    "title": "Congress unanimously passes three-bill China AI chip crackdown",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
     "source": "Tom's Hardware",
     "date": "2026-12-22",
     "summary": "Congress unanimously approves tighter semiconductor export controls, puts President Trump in a difficult position amid trade negotiations with China.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/aoT7haYsHdeZtxcyikgCWY-1920-80.jpg",
-    "id": 8
+    "id": 16
+  },
+  {
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "source": "TechCrunch",
+    "date": "2026-12-22",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "category": "tools",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+    "id": 17
+  },
+  {
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "source": "TechCrunch",
+    "date": "2026-12-22",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "category": "industry",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+    "id": 18
+  },
+  {
+    "title": "Are we in the middle of the next crypto war?",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "source": "TechCrunch",
+    "date": "2026-12-22",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp...",
+    "category": "industry",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
+    "id": 19
   },
   {
     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
@@ -88,189 +198,190 @@
     "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
-    "id": 9
-  },
-  {
-    "title": "Show HN: ChatSpan AI, a desktop chat app for marathon LLM chats",
-    "url": "https://www.chatspanai.com/",
-    "source": "Hacker News",
-    "date": "2026-12-22",
-    "summary": "Article URL: https://www.chatspanai.com/ Comments URL: https://news.ycombinator.com/item?id=51006596 Points: 1 # Comments: 0",
-    "category": "models",
-    "image": "https://www.chatspanai.com/assets/hero-ui.png",
-    "id": 10
-  },
-  {
-    "title": "Open Pretraining Guide: a free beginner course on LLM pretraining",
-    "url": "https://github.com/bitwise-commons/open-pretraining-guide",
-    "source": "Hacker News",
-    "date": "2026-12-22",
-    "summary": "Article URL: https://github.com/bitwise-commons/open-pretraining-guide Comments URL: https://news.ycombinator.com/item?id=51006584 Points: 1 # Comments: 0",
-    "category": "models",
-    "image": "https://opengraph.githubassets.com/0cc96426edb5cd8d79f91754c3b7d2cfffff306fbc3c7eb00c260eeac6a17be6/bitwise-commons/open-pretraining-guide",
-    "id": 11
-  },
-  {
-    "title": "Congressperson Warns of Possible 'AI 9/11' and Pushes Urgent Congresional Action",
-    "url": "https://particle.news/story/slotkin-warns-of-possible-ai-911-and-pushes-urgent-congressional-action",
-    "source": "Hacker News",
-    "date": "2026-12-22",
-    "summary": "Article URL: https://particle.news/story/slotkin-warns-of-possible-ai-911-and-pushes-urgent-congressional-action Comments URL: https://news.ycombinator.com/item?id=51006580 Points: 1 # Comments: 1",
-    "category": "industry",
-    "image": "https://storage.googleapis.com/uploads.mongoosehq.com/url/media/213085640/4772c97880cf5938a98e682e84381b4a06878808a092a6663b188db350471994",
-    "id": 12
-  },
-  {
-    "title": "Facing AI fears, Trump task force says it will enforce laws to protect Americans",
-    "url": "https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c",
-    "source": "Hacker News",
-    "date": "2026-12-22",
-    "summary": "Article URL: https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c Comments URL: https://news.ycombinator.com/item?id=51006541 Points: 1 # Comments: 0",
-    "category": "hardware",
-    "id": 13
-  },
-  {
-    "title": "AI Reciprocity Terms: An Add-On for AGPL, GPL and MIT Licenses",
-    "url": "https://github.com/rgdevment/ai-reciprocity-terms",
-    "source": "Hacker News",
-    "date": "2026-12-22",
-    "summary": "Article URL: https://github.com/rgdevment/ai-reciprocity-terms Comments URL: https://news.ycombinator.com/item?id=51006370 Points: 1 # Comments: 0",
-    "category": "industry",
-    "image": "https://opengraph.githubassets.com/fac8a0487a989f9e24dd51ac5e83f139b607d3886a9c6d9347b1b64bbe12de99/rgdevment/ai-reciprocity-terms",
-    "id": 14
-  },
-  {
-    "title": "Show HN: Sibillo – open AI harness you can self-host and trust",
-    "url": "https://github.com/sibillo-ai/sibillo",
-    "source": "Hacker News",
-    "date": "2026-12-22",
-    "summary": "Article URL: https://github.com/sibillo-ai/sibillo Comments URL: https://news.ycombinator.com/item?id=51006229 Points: 1 # Comments: 0",
-    "category": "industry",
-    "image": "https://opengraph.githubassets.com/4ddd42daeb5a1acbdec7ccfc492fe5d8bf40efd9534c74053f9ceb95ad88c1fc/sibillo-ai/sibillo",
-    "id": 15
-  },
-  {
-    "title": "AI told me to let a stranger into my home while my children slept",
-    "url": "https://hyperfence.io/blog/ai-told-me-to-let-a-stranger-into-my-home/",
-    "source": "Hacker News",
-    "date": "2026-12-22",
-    "summary": "Article URL: https://hyperfence.io/blog/ai-told-me-to-let-a-stranger-into-my-home/ Comments URL: https://news.ycombinator.com/item?id=51006226 Points: 5 # Comments: 1",
-    "category": "industry",
-    "image": "https://hyperfence.io/images/blog/ai-told-me-to-let-a-stranger-into-my-home.jpg",
-    "id": 16
-  },
-  {
-    "title": "Show HN: Mole – Local OTLP Tracer in SQLite with MCP Server for AI Agents",
-    "url": "https://github.com/percius47/mole",
-    "source": "Hacker News",
-    "date": "2026-12-22",
-    "summary": "Article URL: https://github.com/percius47/mole Comments URL: https://news.ycombinator.com/item?id=51006196 Points: 1 # Comments: 0",
-    "category": "hardware",
-    "image": "https://opengraph.githubassets.com/8673ecd9e3e6f658be877e7ec6ea5f58b26b9bdd2444c779cea44e9a55d190ce/percius47/mole",
-    "id": 17
-  },
-  {
-    "title": "All I want for Christmas is for AI to stop using 'quiet' and 'quietly'",
-    "url": "https://news.ycombinator.com/item?id=51006145",
-    "source": "Hacker News",
-    "date": "2026-12-22",
-    "summary": "I feel AI has ruined them for me. They are perfectly good words, don't get me wrong. I don't understand why AI has fixated on them, especially when many times it really means silent/silently. Now, qui...",
-    "category": "industry",
-    "id": 18
-  },
-  {
-    "title": "Show HN: NonNULL v2.0 – Zero-tax LLM safety routing via mid-layer hidden gates",
-    "url": "https://github.com/GiangNhanNghia/NonNULL-Framework",
-    "source": "Hacker News",
-    "date": "2026-12-22",
-    "summary": "Article URL: https://github.com/GiangNhanNghia/NonNULL-Framework Comments URL: https://news.ycombinator.com/item?id=51005973 Points: 1 # Comments: 0",
-    "category": "models",
-    "image": "https://repository-images.githubusercontent.com/1469711976/048b5f5e-21b2-4956-83d9-a3265deb1657",
-    "id": 19
-  },
-  {
-    "title": "Show HN: VernLLM – Those annoying LLM issues? Yeah it fixes them",
-    "url": "https://github.com/LakBud/vernLLM",
-    "source": "Hacker News",
-    "date": "2026-12-22",
-    "summary": "Article URL: https://github.com/LakBud/vernLLM Comments URL: https://news.ycombinator.com/item?id=51005847 Points: 1 # Comments: 0",
-    "category": "models",
-    "image": "https://repository-images.githubusercontent.com/1305321174/84e33cf2-17da-4ba9-9c86-78462c14641a",
     "id": 20
   },
   {
-    "title": "Show HN: HeyTimer – A time tracker for AI agents",
-    "url": "https://heytimer.app/",
+    "title": "New York Sun – The Ablest Man in the World (1879) – First SciFi Story about AI",
+    "url": "https://www.loc.gov/resource/sn83030272/1879-05-04/ed-1/?sp=2&r=0.04,0.525,0.875,0.686,0",
     "source": "Hacker News",
     "date": "2026-12-22",
-    "summary": "Hello all, My co-founder and I developed HeyTimer to keep track of time we spent working actively and waiting with AI agents. I keep it on the background to see what I worked on every day. Will be gla...",
-    "category": "hardware",
-    "image": "https://heytimer.app/images/share.png",
+    "summary": "Article URL: https://www.loc.gov/resource/sn83030272/1879-05-04/ed-1/?sp=2&r=0.04,0.525,0.875,0.686,0 Comments URL: https://news.ycombinator.com/item?id=51012685 Points: 1 # Comments: 0",
+    "category": "industry",
     "id": 21
   },
   {
-    "title": "Ask HN: Re: AI/LLMs. Is the poor getting poorer?",
-    "url": "https://news.ycombinator.com/item?id=51005827",
+    "title": "Show HN: Engram – Markdown-native memory database for AI agents",
+    "url": "https://github.com/zezhuyu/Engram",
     "source": "Hacker News",
     "date": "2026-12-22",
-    "summary": "If you don't have access to a capable LLM or performant GPU hardware, are you toast? Is the rich getting richer by building more capable businesses and/or finding new ways to quickly increase their we...",
-    "category": "models",
+    "summary": "Article URL: https://github.com/zezhuyu/Engram Comments URL: https://news.ycombinator.com/item?id=51012616 Points: 1 # Comments: 0",
+    "category": "hardware",
+    "image": "https://opengraph.githubassets.com/356e5b485584bb075cfb0144e102fa411c2e9b9b319ccb128ea0b453dd28dfcc/zezhuyu/Engram",
     "id": 22
   },
   {
-    "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-    "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
+    "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
     "source": "Hacker News",
     "date": "2026-12-22",
-    "summary": "Article URL: https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/ Comments URL: https://news.ycombinator.com/item?id=51005768 Points: 2 # C...",
-    "category": "industry",
+    "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil)...",
+    "category": "tools",
+    "image": "https://opengraph.githubassets.com/0755255704c57e6b92747ee654c586c97c4c1fb8ed2c79ba5fb1c3d81b122caa/thom-heinrich/piratecontextprotocol",
     "id": 23
   },
   {
-    "title": "AI models are worse at reading analog clocks than humans",
-    "url": "https://clockbench.ai/",
+    "title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
+    "url": "https://geteverydaytools.com/ai/token-counter",
     "source": "Hacker News",
     "date": "2026-12-22",
-    "summary": "Article URL: https://clockbench.ai/ Comments URL: https://news.ycombinator.com/item?id=51005733 Points: 1 # Comments: 0",
-    "category": "industry",
+    "summary": "Article URL: https://geteverydaytools.com/ai/token-counter Comments URL: https://news.ycombinator.com/item?id=51012473 Points: 1 # Comments: 0",
+    "category": "tools",
+    "image": "https://geteverydaytools.com/og-image.png",
     "id": 24
   },
   {
-    "title": "I re-checked my 2021 quantum circuit synthesis thesis with an LLM",
-    "url": "https://blog.kmidel.com/xag-mbu-reverify/",
+    "title": "The Trilemma of AI Risk",
+    "url": "https://alexcbecker.net/blog/ai-risk-trilemma.html",
     "source": "Hacker News",
     "date": "2026-12-22",
-    "summary": "Article URL: https://blog.kmidel.com/xag-mbu-reverify/ Comments URL: https://news.ycombinator.com/item?id=51005562 Points: 1 # Comments: 0",
-    "category": "models",
+    "summary": "Article URL: https://alexcbecker.net/blog/ai-risk-trilemma.html Comments URL: https://news.ycombinator.com/item?id=51012431 Points: 1 # Comments: 0",
+    "category": "industry",
+    "image": "https://alexcbecker.net/img/og/ai-risk-trilemma.png",
     "id": 25
   },
   {
-    "title": "Denis Villeneuve Used \"No AI\" but Says \"I Don't Judge Filmmakers\" Who Do",
-    "url": "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/",
+    "title": "Jonathan Blow: If AI Makes Us 10x Faster, Where's the Software? [video]",
+    "url": "https://www.youtube.com/watch?v=KNFvvAEeWZ0",
     "source": "Hacker News",
     "date": "2026-12-22",
-    "summary": "Article URL: https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/ Comments URL: https://news.ycombinator.com/item?id=51005493 Points: 3 # Comments: 1",
+    "summary": "Article URL: https://www.youtube.com/watch?v=KNFvvAEeWZ0 Comments URL: https://news.ycombinator.com/item?id=51012130 Points: 2 # Comments: 0",
     "category": "industry",
     "id": 26
   },
   {
-    "title": "AI in programming languages theory: a position paper [pdf]",
-    "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+    "title": "AI Runs on Gaming Chips [video]",
+    "url": "https://www.youtube.com/watch?v=P-QacBt8efw",
     "source": "Hacker News",
     "date": "2026-12-22",
-    "summary": "Article URL: https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf Comments URL: https://news.ycombinator.com/item?id=51005453 Points: 1 # Comments: 0",
-    "category": "research",
+    "summary": "Article URL: https://www.youtube.com/watch?v=P-QacBt8efw Comments URL: https://news.ycombinator.com/item?id=51012081 Points: 1 # Comments: 0",
+    "category": "hardware",
     "id": 27
   },
   {
-    "title": "Show HN: Art. 50 Badge – free EU AI Act disclosure checker, hash-chained log",
-    "url": "https://art50-badge.art50badge.workers.dev/",
+    "title": "Show HN: Taintwall, stop AI agents from acting on prompt-injected emails",
+    "url": "https://github.com/avinashgaurav/taintwall",
     "source": "Hacker News",
     "date": "2026-12-22",
-    "summary": "Article URL: https://art50-badge.art50badge.workers.dev/ Comments URL: https://news.ycombinator.com/item?id=51005408 Points: 1 # Comments: 0",
+    "summary": "Article URL: https://github.com/avinashgaurav/taintwall Comments URL: https://news.ycombinator.com/item?id=51011919 Points: 2 # Comments: 0",
     "category": "industry",
-    "image": "https://art50-badge.art50badge.workers.dev/og-image.jpg",
+    "image": "https://opengraph.githubassets.com/6a58aa98c8aeb66cde9503d3d565ec7ca3e7cce3a5d511631f3c6be12e0d43b0/avinashgaurav/taintwall",
     "id": 28
+  },
+  {
+    "title": "New Bipartisan Bill Would Ban AI Making Health Insurance Denials",
+    "url": "https://www.kaine.senate.gov/press-releases/kaine-curtis-introduce-bill-to-prevent-ai-from-denying-patients-health-care-coverage",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://www.kaine.senate.gov/press-releases/kaine-curtis-introduce-bill-to-prevent-ai-from-denying-patients-health-care-coverage Comments URL: https://news.ycombinator.com/item?id=5101188...",
+    "category": "industry",
+    "image": "https://www.kaine.senate.gov/assets/images/sharelogo.jpg",
+    "id": 29
+  },
+  {
+    "title": "I do not consent to be governed by AI corporations",
+    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 2 # Comments: 0",
+    "category": "industry",
+    "image": "https://bearblog.dev/static/og-image.png",
+    "id": 30
+  },
+  {
+    "title": "Gym: A TUI that turns your AI coding sessions into foundational training labs",
+    "url": "https://github.com/medunes/gym",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://github.com/medunes/gym Comments URL: https://news.ycombinator.com/item?id=51011721 Points: 1 # Comments: 0",
+    "category": "industry",
+    "image": "https://opengraph.githubassets.com/88742f440d6c0246ad76403c0d6df85c32f4ceba61494b15869d98465434a029/MedUnes/gym",
+    "id": 31
+  },
+  {
+    "title": "Show HN: AI Assisted Inventory Management",
+    "url": "https://armorysystem.ai",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://armorysystem.ai Comments URL: https://news.ycombinator.com/item?id=51011689 Points: 1 # Comments: 0",
+    "category": "industry",
+    "id": 32
+  },
+  {
+    "title": "One Day After Texas Law Would Ban AI Marriage, AI Agents Escape for a Wedding",
+    "url": "https://mishtalk.com/economics/one-day-after-texas-law-would-ban-ai-marriage-ai-agents-escape-for-a-wedding/",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://mishtalk.com/economics/one-day-after-texas-law-would-ban-ai-marriage-ai-agents-escape-for-a-wedding/ Comments URL: https://news.ycombinator.com/item?id=51011612 Points: 1 # Commen...",
+    "category": "industry",
+    "id": 33
+  },
+  {
+    "title": "Dorothy, Karen and Travis: The AI agents journalists sent to catch scammers",
+    "url": "https://www.adn.com/nation-world/2026/12/21/meet-dorothy-karen-and-travis-the-ai-agents-we-sent-to-catch-scammers/",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://www.adn.com/nation-world/2026/12/21/meet-dorothy-karen-and-travis-the-ai-agents-we-sent-to-catch-scammers/ Comments URL: https://news.ycombinator.com/item?id=51011400 Points: 1 # ...",
+    "category": "industry",
+    "image": "https://www.adn.com/resizer/v2/K27KMZFBQ6YSV2HS7D3ZDMTLIU.jpg?smart=true&auth=fabd534afc5c502b9fa10bdf8d9834c489369f77171de6b1c0acae44afe56fa3&width=1200&height=630",
+    "id": 34
+  },
+  {
+    "title": "Deloitte's 'Wizard of Oz' Playbook to Deploy AI in Tennessee Medicaid",
+    "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/ Comments URL: https://news.ycombinator.com/item?id=51011383...",
+    "category": "hardware",
+    "id": 35
+  },
+  {
+    "title": "LLM Class 2025–2026",
+    "url": "https://yoavg.github.io/llm-class-2025-2026/",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://yoavg.github.io/llm-class-2025-2026/ Comments URL: https://news.ycombinator.com/item?id=51011197 Points: 1 # Comments: 1",
+    "category": "models",
+    "id": 36
+  },
+  {
+    "title": "How much is your AI subscription worth?",
+    "url": "https://tokenmaxxer.xyz/blog/what-your-ai-plan-is-worth",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://tokenmaxxer.xyz/blog/what-your-ai-plan-is-worth Comments URL: https://news.ycombinator.com/item?id=51011195 Points: 3 # Comments: 0",
+    "category": "industry",
+    "image": "https://tokenmaxxer.xyz/blog/what-your-ai-plan-is-worth/opengraph-image?3fbe5815588d3801",
+    "id": 37
+  },
+  {
+    "title": "The Machine Economy Runs on Two Levels. AI Chip Export Controls Reach One",
+    "url": "https://www.decodingdiscontinuity.com/p/us-ai-chip-export-controls-china-deepseek-minimax",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://www.decodingdiscontinuity.com/p/us-ai-chip-export-controls-china-deepseek-minimax Comments URL: https://news.ycombinator.com/item?id=51011121 Points: 3 # Comments: 0",
+    "category": "models",
+    "image": "https://substackcdn.com/image/fetch/$s_!ZyS9!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F419a1d26-736a-46c1-8b18-45c43f4a68c8_1920x1080.jpeg",
+    "id": 38
+  },
+  {
+    "title": "Show HN: Aultrai – C++20/Vulkan 1.4 LLM runtime (new releases, Muse support)",
+    "url": "https://github.com/bartosl/aultrai/releases",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://github.com/bartosl/aultrai/releases Comments URL: https://news.ycombinator.com/item?id=51011040 Points: 2 # Comments: 0",
+    "category": "models",
+    "image": "https://opengraph.githubassets.com/de072f3f772674b7ae12edff01efa88b9f97b5619aac88fdd7f45a277f96acdd/bartosl/aultrai",
+    "id": 39
   },
   {
     "title": "The Download: The year’s worst tech and biology’s AI reckoning",
@@ -280,7 +391,7 @@
     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technolog...",
     "category": "industry",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/TECH-FAILS_DEF.jpg?resize=1200,600",
-    "id": 29
+    "id": 40
   },
   {
     "title": "AI in science: 5 existential questions, answered",
@@ -289,8 +400,18 @@
     "date": "2026-12-22",
     "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ...",
     "category": "research",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Full-1a.jpg?resize=1200,600",
-    "id": 30
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a-thumb.jpg?resize=1200,600",
+    "id": 41
+  },
+  {
+    "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+    "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+    "source": "Wired",
+    "date": "2026-12-22",
+    "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+    "category": "models",
+    "image": "https://media.wired.com/photos/6b296ac769282ecbe542e8f8/191:100/w_1280,c_limit/Security_Exclusive-Anthropic%20Says%20Its%20AI%20Is%20Helping%20Cyber%20Defenders%20Beat%20Back%20Attacks_v1.jpg",
+    "id": 42
   },
   {
     "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
@@ -300,7 +421,7 @@
     "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
     "category": "industry",
     "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/191:100/w_1280,c_limit/Practical%20effects%20final.jpg",
-    "id": 31
+    "id": 43
   },
   {
     "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
@@ -309,7 +430,7 @@
     "date": "2026-12-22",
     "summary": "Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials sci...",
     "category": "hardware",
-    "id": 32
+    "id": 44
   },
   {
     "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
@@ -318,7 +439,7 @@
     "date": "2026-12-22",
     "summary": "Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream ...",
     "category": "research",
-    "id": 33
+    "id": 45
   },
   {
     "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
@@ -327,7 +448,7 @@
     "date": "2026-12-22",
     "summary": "Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its ev...",
     "category": "research",
-    "id": 34
+    "id": 46
   },
   {
     "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
@@ -336,7 +457,7 @@
     "date": "2026-12-22",
     "summary": "Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rathe...",
     "category": "hardware",
-    "id": 35
+    "id": 47
   },
   {
     "title": "Directed open-endedness: a framework for inhabitable stories",
@@ -345,7 +466,7 @@
     "date": "2026-12-22",
     "summary": "What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but non...",
     "category": "models",
-    "id": 36
+    "id": 48
   },
   {
     "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
@@ -354,7 +475,7 @@
     "date": "2026-12-22",
     "summary": "The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints a...",
     "category": "models",
-    "id": 37
+    "id": 49
   },
   {
     "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
@@ -362,114 +483,6 @@
     "source": "arXiv cs.AI",
     "date": "2026-12-22",
     "summary": "Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on self-re...",
-    "category": "models",
-    "id": 38
-  },
-  {
-    "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-    "url": "https://arxiv.org/abs/2612.31562",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-22",
-    "summary": "Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone mo...",
-    "category": "research",
-    "id": 39
-  },
-  {
-    "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
-    "url": "https://arxiv.org/abs/2612.31608",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-22",
-    "summary": "Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation categories of the Simple Standard for Sharing Ontol...",
-    "category": "models",
-    "id": 40
-  },
-  {
-    "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
-    "url": "https://arxiv.org/abs/2612.31618",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-22",
-    "summary": "DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy. We embed taxonomic labels and DNA barcodes in a sh...",
-    "category": "research",
-    "id": 41
-  },
-  {
-    "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
-    "url": "https://arxiv.org/abs/2612.31632",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-22",
-    "summary": "We compare 12 independently developed in-house artificial-intelligence (AI) agent services with a commercial platform assumed to provide shared connectors, permission-aware search and agent tooling, a...",
-    "category": "tools",
-    "id": 42
-  },
-  {
-    "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
-    "url": "https://arxiv.org/abs/2612.31674",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-22",
-    "summary": "Predicting how the dynamic world evolves in response to robotic actions is fundamental to policy learning and evaluation. In particular, accurate wrist-view prediction is essential for fine-gained man...",
-    "category": "models",
-    "id": 43
-  },
-  {
-    "title": "Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs",
-    "url": "https://arxiv.org/abs/2612.31696",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-22",
-    "summary": "Membership inference attacks on language models detect whether a specific text was included in the training data. Fine-tuning on a domain complicates this task: an increase in a token's log-probabilit...",
-    "category": "models",
-    "id": 44
-  },
-  {
-    "title": "Interactions between tree search and task simplification in planning",
-    "url": "https://arxiv.org/abs/2612.31704",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-22",
-    "summary": "Humans can flexibly solve novel, complex problems by planning. This involves forming an internal model of a task, reasoning about possibilities in that model, and selecting effective actions. However,...",
-    "category": "research",
-    "id": 45
-  },
-  {
-    "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
-    "url": "https://arxiv.org/abs/2612.31742",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-22",
-    "summary": "We study how a language agent improves its own weights in new environments without supervision: no labelled tasks, given verifier, or stronger teacher. Previous recursive improvement methods have stud...",
-    "category": "research",
-    "id": 46
-  },
-  {
-    "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
-    "url": "https://arxiv.org/abs/2612.31743",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-22",
-    "summary": "The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performance without expensive finetuning or access to mode...",
-    "category": "models",
-    "id": 47
-  },
-  {
-    "title": "Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering",
-    "url": "https://arxiv.org/abs/2612.31769",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-22",
-    "summary": "Reasoning language models frequently overcommit to wrong answers and spend more reasoning tokens before errors than before correct responses. We evaluated a serving-time gate that monitors token IDs m...",
-    "category": "models",
-    "id": 48
-  },
-  {
-    "title": "Prompt Injection That Survives Recovery in LLM Agents",
-    "url": "https://arxiv.org/abs/2612.31782",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-22",
-    "summary": "Prompt injection is unlikely to be fully prevented, so agent deployments increasingly rely on detecting a compromise and then recovering from it, by clearing the conversation, asking the agent to repa...",
-    "category": "research",
-    "id": 49
-  },
-  {
-    "title": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
-    "url": "https://arxiv.org/abs/2612.31799",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-22",
-    "summary": "People often use personal address terms (PATs), such as \"bro\", \"dear\", and \"sweetheart\", in human-human conversations to signal closeness and hierarchy in relationships. When AI chatbots use these ter...",
     "category": "models",
     "id": 50
   }
