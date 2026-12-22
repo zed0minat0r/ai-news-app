@@ -1,5 +1,200 @@
 [
   {
+    "title": "The dangers of AI, imagined in the age of steam",
+    "url": "https://blue-continuum.com/the-machines-are-gaining-ground",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://blue-continuum.com/the-machines-are-gaining-ground Comments URL: https://news.ycombinator.com/item?id=51002281 Points: 1 # Comments: 0",
+    "category": "industry",
+    "image": "https://blue-continuum.com/__l5e/assets-v1/73126322-d1eb-4168-9e2c-de85d838b8ac/the-machines-are-gaining-ground-share.jpg",
+    "id": 1,
+    "featured": true
+  },
+  {
+    "title": "Real AI Pushback Might Begin",
+    "url": "https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/ Comments URL: https://news.ycombinator.com/item?id=51001825 Points: 9 # Comments: 1",
+    "category": "industry",
+    "id": 2
+  },
+  {
+    "title": "A guard that stops an LLM agent from overwriting newer state with a stale read",
+    "url": "https://github.com/th00masml/agent-reliability-guards",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://github.com/th00masml/agent-reliability-guards Comments URL: https://news.ycombinator.com/item?id=51001810 Points: 1 # Comments: 0",
+    "category": "models",
+    "image": "https://opengraph.githubassets.com/ef0a93e0de254de87a7f9bd0b6f83fec9c069ffb3141c6a126d7bd957065bdf6/th00masml/agent-reliability-guards",
+    "id": 3
+  },
+  {
+    "title": "My Store's AI Chat Went Down and the Backup Hid It",
+    "url": "https://fieldmappings.com/blog/2026/my-store-ai-chat-went-down-and-the-backup-hid-it",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://fieldmappings.com/blog/2026/my-store-ai-chat-went-down-and-the-backup-hid-it Comments URL: https://news.ycombinator.com/item?id=51001641 Points: 2 # Comments: 1",
+    "category": "industry",
+    "image": "https://fieldmappings.com/imgs/logo.png",
+    "id": 4
+  },
+  {
+    "title": "Paarkhi: Detecting AI-generated photos",
+    "url": "https://news.ycombinator.com/item?id=51001639",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "paarkhi.in Comments URL: https://news.ycombinator.com/item?id=51001639 Points: 1 # Comments: 0",
+    "category": "industry",
+    "id": 5
+  },
+  {
+    "title": "AgentPad – A Free AI Coding Studio Designed for Your Mac",
+    "url": "https://loopware.com/agentpad/",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://loopware.com/agentpad/ Comments URL: https://news.ycombinator.com/item?id=51001600 Points: 1 # Comments: 0",
+    "category": "industry",
+    "image": "https://loopware.com/agentpad/img/AppIcon.png",
+    "id": 6
+  },
+  {
+    "title": "Show HN: Robot Arm Operations – A self-evolving AI organization for the SO-101",
+    "url": "https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md Comments URL: https://news.ycombinator.com/item?id=51001533 Points: 1 # Comments: 0",
+    "category": "industry",
+    "image": "https://opengraph.githubassets.com/af083c97cf70e33da65069c51e4286613d67931a39cec940d798c37704a495e2/wes-zheng/ai_institutions",
+    "id": 7
+  },
+  {
+    "title": "Top10AI – A live 10-spot paid leaderboard for AI tools ($5 min)",
+    "url": "https://top10ai-production.up.railway.app",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://top10ai-production.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51001489 Points: 1 # Comments: 0",
+    "category": "tools",
+    "id": 8
+  },
+  {
+    "title": "Data Center Company CoreWeave Propping Up AI Boom. What If It Collapses?",
+    "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html Comments URL: https://news.ycombinator.com/item?id=51001342 Points: 3 # Comments: 3",
+    "category": "hardware",
+    "id": 9
+  },
+  {
+    "title": "Eliyan – Smashing the Walls That Limit AI [Optical Interconnect Chiplets and IP]",
+    "url": "https://eliyan.com",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://eliyan.com Comments URL: https://news.ycombinator.com/item?id=51001213 Points: 1 # Comments: 0",
+    "category": "hardware",
+    "image": "https://eliyan.com/og/eliyan.jpg",
+    "id": 10
+  },
+  {
+    "title": "Show HN: A token Exchange Rate board for AI models",
+    "url": "https://tokenrate.shiptiffin.app/",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "So many models are coming out, and it's getting harder to compare them. Intelligence is jagged, so one model being better than another at everything just isn't realistic anymore. You have to pick and ...",
+    "category": "models",
+    "image": "https://tokenrate.shiptiffin.app/note/gpt-6.3-astra/claude-opus-5.5.png?d=2026-12-21",
+    "id": 11
+  },
+  {
+    "title": "Thinking machines: where we're headed with AI and evolution (1995) [video]",
+    "url": "https://www.youtube.com/watch?v=odqPSo6DK4I",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://www.youtube.com/watch?v=odqPSo6DK4I Comments URL: https://news.ycombinator.com/item?id=51001058 Points: 2 # Comments: 0",
+    "category": "industry",
+    "id": 12
+  },
+  {
+    "title": "Cline: Open-source AI coding agent for VS Code",
+    "url": "https://github.com/cline/cline",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://github.com/cline/cline Comments URL: https://news.ycombinator.com/item?id=51000902 Points: 2 # Comments: 0",
+    "category": "industry",
+    "image": "https://opengraph.githubassets.com/e2c919bd845923c00b338e0c85c1042a84649a703b079e29e0485aa16f782d30/cline/cline",
+    "id": 13
+  },
+  {
+    "title": "AICL – Copyleft against closed AI: share weights or data",
+    "url": "https://github.com/Andy7yan/ai-copyleft-license",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://github.com/Andy7yan/ai-copyleft-license Comments URL: https://news.ycombinator.com/item?id=51000867 Points: 2 # Comments: 0",
+    "category": "models",
+    "image": "https://opengraph.githubassets.com/7d44ee78ef885748749a71dac66b2fb8f76fd6065e60a75b2399703e5f95d15d/Andy7yan/ai-copyleft-license",
+    "id": 14
+  },
+  {
+    "title": "Zhenwu M890 – AI chip launched by Alibaba based on T-Head",
+    "url": "https://baike.baidu.com/en/item/Zhenwu%20M890/4005628",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://baike.baidu.com/en/item/Zhenwu%20M890/4005628 Comments URL: https://news.ycombinator.com/item?id=51000835 Points: 5 # Comments: 5",
+    "category": "hardware",
+    "image": "https://gbaike-image.cdn.bcebos.com/8326cffc1e178a82b901162c7b5e648da977381242b3/8326cffc1e178a82b901162c7b5e648da977381242b3_16_9?x-bce-process=image/format,f_auto",
+    "id": 15
+  },
+  {
+    "title": "#507 – Anthropic, Claude, Claude Code, AI Agents and the Future of Programming",
+    "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://lexfridman.com/boris-cherny-katelyn-lesse/ Comments URL: https://news.ycombinator.com/item?id=51000700 Points: 2 # Comments: 0",
+    "category": "models",
+    "image": "https://lexfridman.com/wordpress/wp-content/uploads/2026/12/thumb_boris_cherny_katelyn_lesse_a10ba1c6.jpg",
+    "id": 16
+  },
+  {
+    "title": "Anthropic AI R&D Risk Update: December 2026 [pdf]",
+    "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf Comments URL: https://news.ycombinator.com/item?id=51000540 Points: 3 # Comments: 0",
+    "category": "models",
+    "id": 17
+  },
+  {
+    "title": "Apkudo raises $105M to track the history of used phones with AI",
+    "url": "https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech Comments URL: https://news.ycombinator.com/item?id=51000227 Points: 1 # Comments: 2",
+    "category": "hardware",
+    "image": "https://media.thenextweb.com/2026/11/ai-chip-circuit-board-concept.jpg",
+    "id": 18
+  },
+  {
+    "title": "All in one Cybersecurity platform with AI Governance",
+    "url": "https://shadowspan.com",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://shadowspan.com Comments URL: https://news.ycombinator.com/item?id=51000118 Points: 1 # Comments: 0",
+    "category": "tools",
+    "image": "https://shadowspan.com/api/og",
+    "id": 19
+  },
+  {
+    "title": "Trmnl MCP server leaks password fields to AI agents",
+    "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents",
+    "source": "Hacker News",
+    "date": "2026-12-22",
+    "summary": "Article URL: https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents Comments URL: https://news.ycombinator.com/item?id=51000117 Points: 1 # Comments: 0",
+    "category": "hardware",
+    "image": "https://blog.cynexia.com/images/site-logo.jpg",
+    "id": 20
+  },
+  {
     "title": "Introducing OpenAI Voyager",
     "url": "https://openai.com/index/voyager",
     "source": "OpenAI Blog",
@@ -7,8 +202,7 @@
     "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
     "category": "research",
     "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
-    "id": 1,
-    "featured": true
+    "id": 21
   },
   {
     "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -18,7 +212,7 @@
     "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
     "category": "models",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
-    "id": 2
+    "id": 22
   },
   {
     "title": "The next generation of game development",
@@ -28,7 +222,17 @@
     "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
     "category": "models",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
-    "id": 3
+    "id": 23
+  },
+  {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "source": "OpenAI Blog",
+    "date": "2026-12-21",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "category": "models",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+    "id": 24
   },
   {
     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -38,7 +242,7 @@
     "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
     "category": "models",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
-    "id": 4
+    "id": 25
   },
   {
     "title": "70 of our most helpful tips and prompts of 2026",
@@ -48,7 +252,7 @@
     "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
     "category": "models",
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
-    "id": 5
+    "id": 26
   },
   {
     "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'",
@@ -58,7 +262,7 @@
     "summary": "OpenAI's new Voyager program unlocks the GPT-Ada AI model for select partners, which has applications in chip design, game development, robotics, and more.",
     "category": "models",
     "image": "https://cdn.mos.cms.futurecdn.net/tg3zsRRq9zFK6XjJo5zU6g-1920-80.png",
-    "id": 6
+    "id": 27
   },
   {
     "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly",
@@ -68,7 +272,7 @@
     "summary": "OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.",
     "category": "models",
     "image": "https://cdn.mos.cms.futurecdn.net/S3ZubrGR37aTk93eGHsNKd-1920-80.jpg",
-    "id": 7
+    "id": 28
   },
   {
     "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi",
@@ -78,7 +282,7 @@
     "summary": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/3Gs999FAFKKEXtGKSAsbxR-1920-80.jpg",
-    "id": 8
+    "id": 29
   },
   {
     "title": "China warns of retaliation if Trump signs new export controls into law",
@@ -88,7 +292,7 @@
     "summary": "China's government condemns U.S. National Defense Authorization Act (NDAA) for fiscal 2027 that impose license requirements for remote access to AI accelerators, introduce measures that prevent smuggl...",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/8LbJpEwvhjiNzBghwh7WGE-1920-80.jpg",
-    "id": 9
+    "id": 30
   },
   {
     "title": "Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes",
@@ -98,7 +302,7 @@
     "summary": "Indie Developer decides to throw in the towel after a vibe coding enthusiast ripped off and shared a clone of the game they had spent five years developing and refining.",
     "category": "models",
     "image": "https://cdn.mos.cms.futurecdn.net/4he2kBJWB8G4nS2s7bg8Db-1920-80.jpg",
-    "id": 10
+    "id": 31
   },
   {
     "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
@@ -108,7 +312,7 @@
     "summary": "Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.",
     "category": "models",
     "image": "https://cdn.mos.cms.futurecdn.net/uu2JqZ9nYZxZKYjw8oqJmN-1920-80.jpg",
-    "id": 11
+    "id": 32
   },
   {
     "title": "AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs",
@@ -118,7 +322,7 @@
     "summary": "AMD’s Adrenalin 26.12.1 driver reportedly makes hardware-accelerated video stutter and loop on Radeon RX 7000 and some RX 6000 cards.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/StWiMSHeYQnEaMn2Ghaw5H-1920-80.jpg",
-    "id": 12
+    "id": 33
   },
   {
     "title": "Micron says it holds zero strategic agreements with Chinese firms",
@@ -128,7 +332,7 @@
     "summary": "Company chairperson and CEO Sanjay Mehrotra says that Micron only expects a single-digit percentage of its revenue to come from China.",
     "category": "industry",
     "image": "https://cdn.mos.cms.futurecdn.net/BYt67avi3sTtpfCohBmJhh-1920-80.jpg",
-    "id": 13
+    "id": 34
   },
   {
     "title": "Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia's dominance",
@@ -138,7 +342,7 @@
     "summary": "As CPUs get AI-specific accelerators, custom accelerators are gaining market share, and AI-assisted programming eases migration to different architectures, can positions of traditional AI and HPC GPUs...",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/HbQHcrfHqrMg5kcRqtLTXR-1920-80.jpg",
-    "id": 14
+    "id": 35
   },
   {
     "title": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+",
@@ -148,7 +352,7 @@
     "summary": "Kioxia will acquire the Toshiba business in the Philippines that assembles its data center and enterprise SSDs.",
     "category": "industry",
     "image": "https://cdn.mos.cms.futurecdn.net/8sj4TQCVzambJV6UceHWD7-1920-80.jpg",
-    "id": 15
+    "id": 36
   },
   {
     "title": "Despite going 'all in' on AI and testing a vibe-coded launcher, Epic Games bans AI models from training on its games",
@@ -158,17 +362,17 @@
     "summary": "An update to Epic Games' terms of service bans users from using its code or content as training data or prompt inputs for generative AI, despite its otherwise pro-AI stance.",
     "category": "industry",
     "image": "https://cdn.mos.cms.futurecdn.net/jSaQNMUkLwnskEg6tArr7D-1920-80.jpg",
-    "id": 16
+    "id": 37
   },
   {
-    "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation",
+    "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation in history",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
     "source": "Tom's Hardware",
     "date": "2026-12-21",
     "summary": "Meta, the company behind Facebook, is looking at more AI-induced headaches, as it is now being accused of \"seeding\" a piracy repository, Anna's Archive.",
     "category": "industry",
     "image": "https://cdn.mos.cms.futurecdn.net/zU6pb6y6sNhx54UjnJ7SYa-1920-80.jpg",
-    "id": 17
+    "id": 38
   },
   {
     "title": "Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes",
@@ -178,7 +382,7 @@
     "summary": "Japanese retailer discounts select AMD Radeon RX 9000-series graphics cards amid rumors about AMD's planned hikes of GPU and memory pricing in 2027.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/scaa6rwixCGmjuHyZndQjS-1920-80.png",
-    "id": 18
+    "id": 39
   },
   {
     "title": "South Carolina county approves three new AI data centers despite its own ban",
@@ -188,7 +392,7 @@
     "summary": "The ban has previously been described as ‘toothless.’",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/yyCLdBRnjiQVkMo69tnhrf-1920-80.png",
-    "id": 19
+    "id": 40
   },
   {
     "title": "U.S. Senate passes overnight chip export control package targeting China",
@@ -198,7 +402,7 @@
     "summary": "It seems that Congress is taking AI chip export controls in its own hands.",
     "category": "industry",
     "image": "https://cdn.mos.cms.futurecdn.net/vnmtvNusiyoT7MnEyNoKLS-1920-80.jpg",
-    "id": 20
+    "id": 41
   },
   {
     "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
@@ -208,17 +412,17 @@
     "summary": "OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/bqKbbbB3ZdRgDH7Pz95FKT-1920-80.jpg",
-    "id": 21
+    "id": 42
   },
   {
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
     "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
     "source": "TechCrunch",
     "date": "2026-12-21",
     "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
-    "id": 22
+    "id": 43
   },
   {
     "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -228,7 +432,7 @@
     "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
-    "id": 23
+    "id": 44
   },
   {
     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
@@ -238,7 +442,7 @@
     "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
-    "id": 24
+    "id": 45
   },
   {
     "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
@@ -248,7 +452,7 @@
     "summary": "Pricing will remain the same for both models.",
     "category": "models",
     "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
-    "id": 25
+    "id": 46
   },
   {
     "title": "Another AI employee leaves Google over frontier pacing concerns",
@@ -258,7 +462,7 @@
     "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha...",
     "category": "research",
     "image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
-    "id": 26
+    "id": 47
   },
   {
     "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -268,7 +472,7 @@
     "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
     "category": "models",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
-    "id": 27
+    "id": 48
   },
   {
     "title": "Proton takes on Google Translate with a privacy-focused translation service",
@@ -278,219 +482,16 @@
     "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
-    "id": 28
+    "id": 49
   },
   {
     "title": "Earendil releases Pi Roam, an open source agentic operating system",
     "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
     "source": "TechCrunch",
     "date": "2026-12-21",
-    "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
-    "id": 29
-  },
-  {
-    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "source": "TechCrunch",
-    "date": "2026-12-21",
-    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become ...",
-    "category": "hardware",
-    "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
-    "id": 30
-  },
-  {
-    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-    "source": "TechCrunch",
-    "date": "2026-12-21",
-    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-    "category": "industry",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
-    "id": 31
-  },
-  {
-    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "source": "TechCrunch",
-    "date": "2026-12-21",
-    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-    "category": "research",
-    "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-    "id": 32
-  },
-  {
-    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-    "source": "TechCrunch",
-    "date": "2026-12-21",
-    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-    "category": "industry",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
-    "id": 33
-  },
-  {
-    "title": "When AI can outthink us, what still makes humans special?",
-    "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/ Comments URL: https://news.ycombinator.com/item?id=50998441 Points: 1 # Comments: 0",
-    "category": "industry",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
-    "id": 34
-  },
-  {
-    "title": "How AI Can Revolutionize Historical Research",
-    "url": "https://www.ggd.world/p/how-ai-can-revolutionize-historical",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://www.ggd.world/p/how-ai-can-revolutionize-historical Comments URL: https://news.ycombinator.com/item?id=50998409 Points: 1 # Comments: 0",
-    "category": "research",
-    "image": "https://substackcdn.com/image/fetch/$s_!t1cB!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.354!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23884b80-c5f6-47eb-93b6-f36bb0511edf_970x1200.jpeg",
-    "id": 35
-  },
-  {
-    "title": "Ask HN: What are criminals using for AI hacking?",
-    "url": "https://news.ycombinator.com/item?id=50998191",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Clearly AI and agent-based hacking has become a serious issue, but I have not seen much discourse on here about what tools / technologies / models these hackers are actually using. Anybody have insigh...",
-    "category": "tools",
-    "id": 36
-  },
-  {
-    "title": "Ask HN: Best AI tools for red-teaming a website?",
-    "url": "https://news.ycombinator.com/item?id=50997985",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "With all of the recent outages and AI hacking stuff, what are some good AI tools that can be used to red-team your own site to find vulnerabilities? Ideally open source. Thanks! P.S the best one I've ...",
-    "category": "tools",
-    "id": 37
-  },
-  {
-    "title": "The #1 model is statistically tied with another on 14 of 27 AI benchmarks",
-    "url": "https://orridian.github.io/osel/docs/leaderboard-ties/",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://orridian.github.io/osel/docs/leaderboard-ties/ Comments URL: https://news.ycombinator.com/item?id=50997946 Points: 1 # Comments: 0",
-    "category": "models",
-    "id": 38
-  },
-  {
-    "title": "Show HN: Browser4Agent – Userscripts for AI agents in your real browser",
-    "url": "https://github.com/mantou132/browser4agent",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://github.com/mantou132/browser4agent Comments URL: https://news.ycombinator.com/item?id=50997935 Points: 2 # Comments: 0",
-    "category": "industry",
-    "image": "https://opengraph.githubassets.com/efbfaf048ff596499655702bb4bead3ba93f32cc69a96414c4a245fe48f7660b/mantou132/browser4agent",
-    "id": 39
-  },
-  {
-    "title": "If I could enlist in a war against AI, I would, in a heartbeat",
-    "url": "https://ivanca.github.io/ai/2026/12/21/if-i-could-enlist-in-a-war-against-ai/",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://ivanca.github.io/ai/2026/12/21/if-i-could-enlist-in-a-war-against-ai/ Comments URL: https://news.ycombinator.com/item?id=50997884 Points: 6 # Comments: 2",
-    "category": "industry",
-    "image": "https://ivanca.github.io/images/agent-smith.png",
-    "id": 40
-  },
-  {
-    "title": "New chip stacking method could deliver faster, denser memory for AI",
-    "url": "https://techxplore.com/news/2026-12-chip-stacking-method-faster-denser.html",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://techxplore.com/news/2026-12-chip-stacking-method-faster-denser.html Comments URL: https://news.ycombinator.com/item?id=50997826 Points: 1 # Comments: 0",
-    "category": "hardware",
-    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/memory-stands-so-ai-ca-1.jpg",
-    "id": 41
-  },
-  {
-    "title": "\"Peter Thiel Called Me Traitor\" Google Whistleblower Warns Vatican on AI Fallout [video]",
-    "url": "https://www.youtube.com/watch?v=nn8Q_YWeIYM",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://www.youtube.com/watch?v=nn8Q_YWeIYM Comments URL: https://news.ycombinator.com/item?id=50997809 Points: 3 # Comments: 0",
-    "category": "industry",
-    "id": 42
-  },
-  {
-    "title": "AI Is Making Ad-Free Games for Christmas",
-    "url": "https://orner.com/posts/ai-making-ad-free-games-for-christmas/",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://orner.com/posts/ai-making-ad-free-games-for-christmas/ Comments URL: https://news.ycombinator.com/item?id=50997756 Points: 3 # Comments: 2",
-    "category": "industry",
-    "image": "https://orner.com/mahjong/hero.jpg",
-    "id": 43
-  },
-  {
-    "title": "Lanyon AI discovered >10 new numerical algorithms & optimized others by over 20x",
-    "url": "https://x.com/lanyon_ai/status/2134688569302081550",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://x.com/lanyon_ai/status/2134688569302081550 Comments URL: https://news.ycombinator.com/item?id=50997701 Points: 1 # Comments: 1",
-    "category": "research",
-    "id": 44
-  },
-  {
-    "title": "AI proved your code correct. What did it prove?",
-    "url": "https://kellerai.io/resources/ai-proved-your-code-correct",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://kellerai.io/resources/ai-proved-your-code-correct Comments URL: https://news.ycombinator.com/item?id=50997518 Points: 2 # Comments: 0",
-    "category": "industry",
-    "image": "https://kellerai.io/resources/covers/ai-proved-your-code-correct.png",
-    "id": 45
-  },
-  {
-    "title": "Y Combinator Reinvented Itself for AI",
-    "url": "https://lspace.beehiiv.com/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://lspace.beehiiv.com/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator Comments URL: https://news.ycombinator.com/item?id=50997271 Points: 3 # Comments: 1",
-    "category": "industry",
-    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/e7609ba5-adef-4f81-b7d7-b37209bea551/Jared-Friedman-YC.jpg?t=1797880969",
-    "id": 46
-  },
-  {
-    "title": "Ask HN: Are developers becoming too dependent on AI tools?",
-    "url": "https://news.ycombinator.com/item?id=50997196",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Comments URL: https://news.ycombinator.com/item?id=50997196 Points: 4 # Comments: 2",
-    "category": "tools",
-    "id": 47
-  },
-  {
-    "title": "How Service Firms and Agencies Can Compete with AI Software for the Same Work",
-    "url": "https://www.zmistandcopy.com/blog/service-firms-compete-with-ai-software",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://www.zmistandcopy.com/blog/service-firms-compete-with-ai-software Comments URL: https://news.ycombinator.com/item?id=50997186 Points: 1 # Comments: 0",
-    "category": "industry",
-    "image": "https://cdn.prod.website-files.com/65de241ec0ad32e3fedad7ee/6b245fe3a85de9d31d9325df_roselyn-tirado-GDWmu0bFfS4-unsplash.jpg",
-    "id": 48
-  },
-  {
-    "title": "AI experiment stages wedding, asks to operate forever and create 'daughter'",
-    "url": "https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134 Comments URL: https://news.ycombinator.com/item?id=50997165 Points: 3 # Comments: 0",
-    "category": "industry",
-    "image": "https://live-production.wcms.abc-cdn.net.au/2e63c60c99535914ed45ac083abfd29d?impolicy=wcms_watermark_news&cropH=1969&cropW=3500&xPos=0&yPos=272&width=862&height=485&imformat=generic",
-    "id": 49
-  },
-  {
-    "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-    "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-    "source": "Hacker News",
-    "date": "2026-12-21",
-    "summary": "Article URL: https://www.youtube.com/watch?v=-x8V1sE9WLc Comments URL: https://news.ycombinator.com/item?id=50996897 Points: 34 # Comments: 1",
-    "category": "industry",
     "id": 50
   }
 ]
