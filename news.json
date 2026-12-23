@@ -1,13 +1,358 @@
 [
   {
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI Blog",
+    "date": "2026-12-23",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "category": "industry",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+    "id": 1,
+    "featured": true
+  },
+  {
+    "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+    "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+    "source": "Tom's Hardware",
+    "date": "2026-12-23",
+    "summary": "An investigation of publicly available documents reveals that Chinese companies ordered millions of dollars' worth of Nvidia AI chips from 2023 to 2026.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/Uv5wjssM7zH4Bq9VGAsRV3-1920-80.jpg",
+    "id": 2
+  },
+  {
+    "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
+    "source": "Tom's Hardware",
+    "date": "2026-12-23",
+    "summary": "Inner Mongolia has abundant electricity generation capacity, but its local power distribution infrastructure cannot expand fast enough to accommodate demand from new data centers.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/RE8o4v8CYitxoGAJXmpV9U-1920-80.jpg",
+    "id": 3
+  },
+  {
+    "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
+    "source": "Tom's Hardware",
+    "date": "2026-12-23",
+    "summary": "Endor Labs researcher Peyton Kennedy found that Odysseus, the self-hosted AI harness and workspace created by PewDiePie, is vulnerable to malicious prompt injection through RSS headlines and URLs, Cal...",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/DosZJDkT7vgDfMkcpvFzF7-1920-80.jpg",
+    "id": 4
+  },
+  {
+    "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+    "source": "Tom's Hardware",
+    "date": "2026-12-23",
+    "summary": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/BmCLctM6aSnQLJTGKsBWRJ-1920-80.jpg",
+    "id": 5
+  },
+  {
+    "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+    "source": "Tom's Hardware",
+    "date": "2026-12-23",
+    "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/6nta6BCLU36WmP2YccZKB5-1920-80.jpg",
+    "id": 6
+  },
+  {
+    "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+    "source": "Tom's Hardware",
+    "date": "2026-12-23",
+    "summary": "Samsung Electronics will pay semiconductor workers performance bonuses up to 100% of their base salary for the second half of 2026. This is on top of Samsung's profit-sharing program that union member...",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/LfKC4ux6U3kDuWKCaGCJG8-1920-80.jpg",
+    "id": 7
+  },
+  {
+    "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
+    "source": "Tom's Hardware",
+    "date": "2026-12-23",
+    "summary": "Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks against semiconductor companies and U.S. government institutions from a group that it believes is align...",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/iiBPT3tVuXkSdD4xCKSR9m-1920-80.png",
+    "id": 8
+  },
+  {
+    "title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
+    "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+    "source": "Tom's Hardware",
+    "date": "2026-12-23",
+    "summary": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the out-of-the-b...",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/xdhgqixy5N9VJosEoHKxLB-1920-80.jpg",
+    "id": 9
+  },
+  {
+    "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
+    "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+    "source": "Tom's Hardware",
+    "date": "2026-12-23",
+    "summary": "Kioxia won JAXA funding to develop SSD firmware that uses high temperatures in low-Earth orbit to restore worn flash memory.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/ZBPS6tr2RZtgE2vc5Zk4XD-1920-80.jpg",
+    "id": 10
+  },
+  {
+    "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+    "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+    "source": "Tom's Hardware",
+    "date": "2026-12-23",
+    "summary": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, poten...",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/ofDR97Gr4RXxuMVVBxNAYi-1920-80.jpg",
+    "id": 11
+  },
+  {
+    "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
+    "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic",
+    "source": "Tom's Hardware",
+    "date": "2026-12-23",
+    "summary": "There’s a new scam trending in the world of Steam games where a dodgy dev will publish a remaster or reboot of a classic video game with no right to do so. Team Buddies is the latest example.",
+    "category": "industry",
+    "image": "https://cdn.mos.cms.futurecdn.net/3wZVQLzhh4UU3Nd8jBf8KG-1920-80.jpg",
+    "id": 12
+  },
+  {
+    "title": "ChatGPT Astra decodes handwriting from audio recording of a person writing",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
+    "source": "Tom's Hardware",
+    "date": "2026-12-23",
+    "summary": "While 65% might sound low, it's still a feat to guess what someone wrote just by listening to their pen strokes.",
+    "category": "models",
+    "image": "https://cdn.mos.cms.futurecdn.net/eoGFTAfRVSB6eiHzu5mQr8-1920-80.png",
+    "id": 13
+  },
+  {
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "source": "TechCrunch",
+    "date": "2026-12-23",
+    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "category": "tools",
+    "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
+    "id": 14
+  },
+  {
+    "title": "New AI breakthroughs cut encryption's survival clock",
+    "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://www.axios.com/2026/12/23/ai-encryption-survival-clock Comments URL: https://news.ycombinator.com/item?id=51027013 Points: 1 # Comments: 0",
+    "category": "research",
+    "id": 15
+  },
+  {
+    "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+    "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market Comments URL: https://news.ycombinator.com/item?id=51026847 Points: 4 # ...",
+    "category": "hardware",
+    "image": "https://i.guim.co.uk/img/media/3ca734e5d143bb0c4599902e2b2d287c7ebcbc67/667_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5833380802e612eb7e5f31b318985445",
+    "id": 16
+  },
+  {
+    "title": "With AI anyone can build the next Amazon and better",
+    "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping Comments URL: https://news.ycombinator.com/item?id=51026843 Points: 4 # Comments: 1",
+    "category": "industry",
+    "image": "https://assets.aboutamazon.com/dims4/default/5e55445/2147483647/strip/true/crop/2000x1000+0+2/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fa0%2F0d%2F2f250bd64c88a747ab7986a4780b%2Flifestyle-01.jpg",
+    "id": 17
+  },
+  {
+    "title": "Chata – Running LLM on your Intel laptop made easy",
+    "url": "https://github.com/marverix/chata",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://github.com/marverix/chata Comments URL: https://news.ycombinator.com/item?id=51026795 Points: 2 # Comments: 1",
+    "category": "models",
+    "image": "https://opengraph.githubassets.com/408ba62f3c0306711290f745dabfff71d9a25d572386663478b2bae6a8e00ee0/marverix/chata",
+    "id": 18
+  },
+  {
+    "title": "Ask HN: AI \"agents\" (not chatbots) for regular office work (not coding)",
+    "url": "https://news.ycombinator.com/item?id=51026774",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "I am a knowledgeworker, I spend my days between emails, Team, spreadsheets (creating, editing, adding data), word documents, reading .pdf(s), ERP, SaaS (downloading files/data). I do use ChatGPT and C...",
+    "category": "models",
+    "id": 19
+  },
+  {
+    "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+    "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 7 # Comments: 0",
+    "category": "industry",
+    "id": 20
+  },
+  {
+    "title": "Show HN: Saypace – Offline 45-IPA American English Audio Lab and Android AI",
+    "url": "https://saypace-english.github.io/american-english-ipa-chart/",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://saypace-english.github.io/american-english-ipa-chart/ Comments URL: https://news.ycombinator.com/item?id=51026629 Points: 1 # Comments: 0",
+    "category": "industry",
+    "image": "https://saypace-english.github.io/assets/feature-graphic.jpg",
+    "id": 21
+  },
+  {
+    "title": "Jobs That AI Will Take over First (Is Yours on the List?)",
+    "url": "https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/ Comments URL: https://news.ycombinator.com/item?id=51026544 Points: 4 # Comments: 1",
+    "category": "industry",
+    "image": "https://upperclasscareer.com/wp-content/uploads/2025/04/15-Jobs-at-High-Risk-of-AI-Is-Yours-On-The-list-featured.jpg",
+    "id": 22
+  },
+  {
+    "title": "Show HN: CatBox – Build your own local AI workspace (Claude, Codex, Gemini)",
+    "url": "https://github.com/guigulaoshi/catbox",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://github.com/guigulaoshi/catbox Comments URL: https://news.ycombinator.com/item?id=51026523 Points: 2 # Comments: 0",
+    "category": "models",
+    "image": "https://repository-images.githubusercontent.com/1503907577/5fa32f36-5bbd-45ea-9538-54b19182f482",
+    "id": 23
+  },
+  {
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 41 # Comments: 13",
+    "category": "hardware",
+    "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+    "id": 24
+  },
+  {
+    "title": "Holiday-Themed AI Agent CTF",
+    "url": "https://escape.tenetsecurity.ai/",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://escape.tenetsecurity.ai/ Comments URL: https://news.ycombinator.com/item?id=51026238 Points: 1 # Comments: 1",
+    "category": "industry",
+    "image": "https://escape.tenetsecurity.ai/assets/og-preview-v2.jpg",
+    "id": 25
+  },
+  {
+    "title": "Show HN: StillSafe – Check what keys and source maps your AI-built app ships",
+    "url": "https://stillsafe.galgrodetzki.workers.dev/",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://stillsafe.galgrodetzki.workers.dev/ Comments URL: https://news.ycombinator.com/item?id=51026199 Points: 1 # Comments: 0",
+    "category": "industry",
+    "id": 26
+  },
+  {
+    "title": "Grammarly Settles with Authors Who Sued It for Creating AI Doppelgangers",
+    "url": "https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819 Comments URL: https://news.ycombinator.com/item?id=51026022 Poin...",
+    "category": "industry",
+    "image": "https://gizmodo.com/app/uploads/2026/03/Shishir-Mehrotra-CEO-of-Grammarly-1200x675.jpg",
+    "id": 27
+  },
+  {
+    "title": "Show HN: Mini-RL – Build an LLM reinforcement learning system from scratch",
+    "url": "https://github.com/shenli/mini-rl",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://github.com/shenli/mini-rl Comments URL: https://news.ycombinator.com/item?id=51025981 Points: 1 # Comments: 0",
+    "category": "models",
+    "image": "https://opengraph.githubassets.com/fe6a089ba4a5166dbb5b01bba53ad80f4c540820975ebf15c9241ee7a5653679/shenli/mini-rl",
+    "id": 28
+  },
+  {
+    "title": "Show HN: Z0 – Math proven web framework for AI agents",
+    "url": "https://github.com/agentum-cloud/z0",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://github.com/agentum-cloud/z0 Comments URL: https://news.ycombinator.com/item?id=51025939 Points: 1 # Comments: 1",
+    "category": "tools",
+    "image": "https://opengraph.githubassets.com/c95c44f9decf70693cc38ed6edd0d0e5a25aa2e50d8e6228939f0a18c01a9430/agentum-cloud/z0",
+    "id": 29
+  },
+  {
+    "title": "Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
+    "url": "https://singularityrecord.com",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "My college try at making a single resource to track the pace of the frontier and the strain on social fabric ++ have a single portal for understanding changes during this period of rapid change. Pulli...",
+    "category": "models",
+    "image": "https://singularityrecord.com/opengraph-image?99918c82736c0a03",
+    "id": 30
+  },
+  {
+    "title": "Shamshi AI new AI cool",
+    "url": "https://shamshiai.multiscreensite.com/",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://shamshiai.multiscreensite.com/ Comments URL: https://news.ycombinator.com/item?id=51025840 Points: 1 # Comments: 0",
+    "category": "industry",
+    "id": 31
+  },
+  {
+    "title": "227,187 damaged LLM streams through my SSE parser: one bug found and fixed",
+    "url": "https://github.com/ShatteredSovereign/sovereign-llm-stream-parsers/blob/main/docs/benchmarks/2026-12-21-stream-stress/report.md",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://github.com/ShatteredSovereign/sovereign-llm-stream-parsers/blob/main/docs/benchmarks/2026-12-21-stream-stress/report.md Comments URL: https://news.ycombinator.com/item?id=51025676...",
+    "category": "models",
+    "image": "https://opengraph.githubassets.com/90bb086a3a9aeadde6076cf5e0caa9d2346c46b8ae2ea9051c7cefd40e17a0a6/ShatteredSovereign/sovereign-llm-stream-parsers",
+    "id": 32
+  },
+  {
+    "title": "Saudi banks restrict overseas access amid AI-driven cyber threats",
+    "url": "https://english.ajel.sa/business/jdfm7d2yh",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "summary": "Article URL: https://english.ajel.sa/business/jdfm7d2yh Comments URL: https://news.ycombinator.com/item?id=51025606 Points: 2 # Comments: 0",
+    "category": "industry",
+    "image": "https://ajel.sa/cdn-cgi/image/width=1200,height=675,fit=cover,gravity=auto,format=jpeg/https://cdn.ajel.sa/articles/2026-12/template-person-1-1797800265714-N7q3acSx.jpg",
+    "id": 33
+  },
+  {
+    "title": "The Download: Science’s existential AI crisis and the right to know",
+    "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-23",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swe...",
+    "category": "research",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a-thumb.jpg?resize=1200,600",
+    "id": 34
+  },
+  {
+    "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "source": "Wired",
+    "date": "2026-12-23",
+    "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+    "category": "hardware",
+    "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/191:100/w_1280,c_limit/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
+    "id": 35
+  },
+  {
     "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
     "url": "https://arxiv.org/abs/2612.35591",
     "source": "arXiv cs.AI",
     "date": "2026-12-23",
     "summary": "The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is t...",
     "category": "models",
-    "id": 1,
-    "featured": true
+    "id": 36
   },
   {
     "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
@@ -16,7 +361,7 @@
     "date": "2026-12-23",
     "summary": "Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Lin...",
     "category": "hardware",
-    "id": 2
+    "id": 37
   },
   {
     "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
@@ -25,7 +370,7 @@
     "date": "2026-12-23",
     "summary": "Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price leve...",
     "category": "models",
-    "id": 3
+    "id": 38
   },
   {
     "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
@@ -34,7 +379,7 @@
     "date": "2026-12-23",
     "summary": "Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack ...",
     "category": "models",
-    "id": 4
+    "id": 39
   },
   {
     "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
@@ -43,7 +388,7 @@
     "date": "2026-12-23",
     "summary": "LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this division of labor changes a sy...",
     "category": "models",
-    "id": 5
+    "id": 40
   },
   {
     "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
@@ -52,7 +397,7 @@
     "date": "2026-12-23",
     "summary": "Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and...",
     "category": "research",
-    "id": 6
+    "id": 41
   },
   {
     "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
@@ -61,7 +406,7 @@
     "date": "2026-12-23",
     "summary": "Quantum kernels are sometimes reported to outperform classical methods, but some comparisons rely on untuned classical baselines or random data splits. We test this claim on ECG and Collider anomaly d...",
     "category": "models",
-    "id": 7
+    "id": 42
   },
   {
     "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
@@ -70,7 +415,7 @@
     "date": "2026-12-23",
     "summary": "Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offloading full KV histories to h...",
     "category": "models",
-    "id": 8
+    "id": 43
   },
   {
     "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
@@ -79,7 +424,7 @@
     "date": "2026-12-23",
     "summary": "Much of the knowledge of the Indonesian archipelago (Nusantara) is preserved in manuscripts written in regional scripts. Reading them requires not only recognizing the shapes of the characters but als...",
     "category": "models",
-    "id": 9
+    "id": 44
   },
   {
     "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
@@ -88,7 +433,7 @@
     "date": "2026-12-23",
     "summary": "How can we tell whether a method that assigns credit to the individual steps of an agent trajectory is assigning it correctly? Credit assignment is central to reinforcement learning for LLM agents, ye...",
     "category": "models",
-    "id": 10
+    "id": 45
   },
   {
     "title": "FlipPy: Pythonic Probabilistic Programming",
@@ -97,7 +442,7 @@
     "date": "2026-12-23",
     "summary": "Probabilistic programming languages provide a user-friendly interface for specifying complex probabilistic models and inference algorithms over those models. Within psychology and cognitive science, p...",
     "category": "research",
-    "id": 11
+    "id": 46
   },
   {
     "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
@@ -106,7 +451,7 @@
     "date": "2026-12-23",
     "summary": "Brain graph learning provides a powerful framework for studying psychiatric disorders by modeling interactions among brain regions. However, existing approaches often treat brain regions as homogeneou...",
     "category": "models",
-    "id": 12
+    "id": 47
   },
   {
     "title": "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language",
@@ -115,7 +460,7 @@
     "date": "2026-12-23",
     "summary": "Programmatic policies offer an appealing representation for reinforcement learning because they can translate the general knowledge encoded in foundation models into functions that issue low-level act...",
     "category": "models",
-    "id": 13
+    "id": 48
   },
   {
     "title": "Arrow Flow Matching for Reaction Mechanisms",
@@ -124,7 +469,7 @@
     "date": "2026-12-23",
     "summary": "Chemists explain a reaction by drawing arrows. Each arrow moves one pair of valence electrons, and an elementary step made of such arrows creates no atom and no electron. We propose a generative model...",
     "category": "research",
-    "id": 14
+    "id": 49
   },
   {
     "title": "Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus",
@@ -132,321 +477,6 @@
     "source": "arXiv cs.AI",
     "date": "2026-12-23",
     "summary": "Verifying normative reasoning across large, contested legal corpora requires formal guarantees that unconstrained language models cannot provide on their own, yet manual formalization rarely scales be...",
-    "category": "research",
-    "id": 15
-  },
-  {
-    "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
-    "url": "https://arxiv.org/abs/2612.35873",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Chain-of-thought (CoT) monitoring can help oversee powerful AI models, but its reliability depends on models being unable to control their CoT to evade monitors. This capability, CoT controllability, ...",
-    "category": "research",
-    "id": 16
-  },
-  {
-    "title": "Probabilistic End-to-End Hierarchical Forecasting with Conditional Flow Matching",
-    "url": "https://arxiv.org/abs/2612.35874",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Probabilistic forecasting in hierarchical settings requires generating distributions over future trajectories that satisfy strict aggregation constraints while capturing complex uncertainty. We propos...",
-    "category": "research",
-    "id": 17
-  },
-  {
-    "title": "Do LLMs Have Research Taste? An Analysis Using BoLeBench",
-    "url": "https://arxiv.org/abs/2612.35887",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Large language models (LLMs) are increasingly used for recursive self-improvement, in which they generate and implement research ideas intended to advance their own capabilities. With finite compute, ...",
-    "category": "models",
-    "id": 18
-  },
-  {
-    "title": "Seeing Beyond the Target: Guiding Multimodal Lifelong Navigation with Visual Context",
-    "url": "https://arxiv.org/abs/2612.35901",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Multimodal lifelong navigation requires an agent to find successive targets in the same environment by reusing historical observations alongside the current observation. These observations provide spa...",
-    "category": "research",
-    "id": 19
-  },
-  {
-    "title": "When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
-    "url": "https://arxiv.org/abs/2612.35957",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Data centers often hold GPUs below their rated power to stay within rack and site power limits. Under such a cap, the firmware lowers the GPU's clocks and workloads slow down. A serving stack tuned at...",
-    "category": "hardware",
-    "id": 20
-  },
-  {
-    "title": "From Skill Representations to Coaching Decisions: A Skill-Conditioned Policy for Real-Time Instruction",
-    "url": "https://arxiv.org/abs/2612.35964",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Pretrained representations of people can support personalization by encoding stable individual characteristics. When an agent uses such a representation to act, its errors can affect the person it rep...",
-    "category": "research",
-    "id": 21
-  },
-  {
-    "title": "Skill Modulates Coaching Language in Embodied Motor Learning",
-    "url": "https://arxiv.org/abs/2612.35977",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Effective coaching requires instruction to be tailored to each student's skill level. While prior work has shown the importance of adaptive feedback, there is little quantitative evidence showing how ...",
-    "category": "models",
-    "id": 22
-  },
-  {
-    "title": "Efficient Prover-Estimator Debate",
-    "url": "https://arxiv.org/abs/2612.35987",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Prover--estimator debate replaces the search for a false step in a recursive argument with probabilistic forecasts that a prover can challenge. Existing soundness guarantees establish the existence of...",
-    "category": "research",
-    "id": 23
-  },
-  {
-    "title": "HILT: Hazard-Informed Localized Teaching for Safer Language Models",
-    "url": "https://arxiv.org/abs/2612.35995",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Safety training for tool-using language models must correct hazardous decisions while retaining useful task behavior. Trajectory-level feedback identifies unsafe episodes but leaves unclear where corr...",
-    "category": "research",
-    "id": 24
-  },
-  {
-    "title": "Homotopy-Class Enumeration with Multi-Solution Jump Point Search",
-    "url": "https://arxiv.org/abs/2612.36028",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "On 8-connected grids, the k shortest paths often follow the same route and differ only in move order. Homotopy classes group paths that can be deformed into one another without crossing an obstacle, s...",
-    "category": "models",
-    "id": 25
-  },
-  {
-    "title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
-    "url": "https://arxiv.org/abs/2612.36042",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Large Decision Models such as Jev have drawn wide attention for making choices: given a situation and a question, they return a probability for every allowed answer. This makes them natural rankers fo...",
-    "category": "models",
-    "id": 26
-  },
-  {
-    "title": "Graph Diffusion Generates Biological Pathways Supported by Independent Transcriptomic Evidence",
-    "url": "https://arxiv.org/abs/2612.36060",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Curated metabolic reconstructions encode established biochemical knowledge but remain incomplete. We develop a graph diffusion framework that generates biological pathway candidates by jointly modelin...",
-    "category": "models",
-    "id": 27
-  },
-  {
-    "title": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
-    "url": "https://arxiv.org/abs/2612.36067",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a single daily map. This creates a temporal mismatch as response resources are staged ...",
-    "category": "tools",
-    "id": 28
-  },
-  {
-    "title": "Goal Recognition in Incomplete Domain Models: Rationality as Model Evidence",
-    "url": "https://arxiv.org/abs/2612.36082",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Goal recognition aims to infer an actor's intended goal from a sequence of observed actions. Existing approaches commonly assume a complete domain model, whereas in many real-world scenarios an observ...",
-    "category": "models",
-    "id": 29
-  },
-  {
-    "title": "Stage-adaptive versus single-prompt large language model counseling service with the same persona prompt under two conversation models in a public kiosk service",
-    "url": "https://arxiv.org/abs/2612.36090",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Background: Large language model (LLM) counseling services usually run on one fixed prompt with no representation of where the conversation stands. Whether a server-held stage state fed back to the mo...",
-    "category": "models",
-    "id": 30
-  },
-  {
-    "title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
-    "url": "https://arxiv.org/abs/2612.36094",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Social deduction games demand reasoning and decision-making under uncertainty and deception. Existing LLM-based and neuro-symbolic agents track beliefs over hidden roles, but they select actions by pr...",
-    "category": "models",
-    "id": 31
-  },
-  {
-    "title": "DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone",
-    "url": "https://arxiv.org/abs/2612.36106",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Masked diffusion language models (MDLMs) can generate many tokens in parallel yet their decoding throughput is still limited. Vanilla MDLMs denoise the whole sequence at every step precluding the use ...",
-    "category": "models",
-    "id": 32
-  },
-  {
-    "title": "Social Deduction Games for LLM Social Skills Improvement",
-    "url": "https://arxiv.org/abs/2612.36107",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Large language models are increasingly deployed as interactive agents, yet their social ability remains limited: they tend to be overly compliant and struggle with strategic interaction such as negoti...",
-    "category": "models",
-    "id": 33
-  },
-  {
-    "title": "Agentic Optimization for Hardware-Aware Large Language Model Compression",
-    "url": "https://arxiv.org/abs/2612.36110",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Large language model (LLM) compression policies can combine weight quantization, low-rank key-value (KV) representations, and sparse attention. These choices affect both model quality and inference ef...",
-    "category": "models",
-    "id": 34
-  },
-  {
-    "title": "Do Neurons Stay Clean When a Language Model Becomes a Retriever?",
-    "url": "https://arxiv.org/abs/2612.36120",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Search and recommendation systems increasingly build retrievers from large language models, often as encoders that turn a request or item into one vector. If such a retriever could be understood by re...",
-    "category": "models",
-    "id": 35
-  },
-  {
-    "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
-    "url": "https://arxiv.org/abs/2612.36125",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Instruction-driven video editing requires models to make requested changes while preserving relevant source content and temporal consistency. We introduce VE-Coder, a video-editing harness that places...",
-    "category": "models",
-    "id": 36
-  },
-  {
-    "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
-    "url": "https://arxiv.org/abs/2612.36145",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "LLM agents must deliver relevant evidence from growing interaction histories within limited reader contexts. Preserved interactions can still be excluded during retrieval and context selection. TagGra...",
-    "category": "models",
-    "id": 37
-  },
-  {
-    "title": "CFR-bench: A benchmark for evaluating large language models on complex code reasoning",
-    "url": "https://arxiv.org/abs/2612.36165",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Reasoning about code is an important capability of large language models (LLMs). Many existing benchmarks focus on individual functions, testing how well models predict inputs and outputs or whether t...",
-    "category": "research",
-    "id": 38
-  },
-  {
-    "title": "Inductive Biases in Natural Systems",
-    "url": "https://arxiv.org/abs/2612.36167",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Contemporary AI has achieved remarkable progress through scale and empirical trial and error, yet this paradigm leaves models to learn computational solutions from scratch for problems that evolution ...",
-    "category": "hardware",
-    "id": 39
-  },
-  {
-    "title": "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents",
-    "url": "https://arxiv.org/abs/2612.36177",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Self-improving LLM agents keep or discard their own modifications according to a verifier. We ask whether a verifier that can be satisfied by fitting the visible tests selects for specification violat...",
-    "category": "models",
-    "id": 40
-  },
-  {
-    "title": "Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents",
-    "url": "https://arxiv.org/abs/2612.36183",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Supervising decision-time reasoning in embodied agents faces a fundamental information asymmetry: an offline annotator of a recorded demonstration observes the executed action and its outcome, whereas...",
-    "category": "research",
-    "id": 41
-  },
-  {
-    "title": "EmoLongBench: Evaluating Emotional Support Across Long Conversations",
-    "url": "https://arxiv.org/abs/2612.36213",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Evaluating the emotional support capabilities of large language models (LLMs) requires realistic, sustained interactions. However, existing benchmarks primarily rely on short dialogues, often limited ...",
-    "category": "models",
-    "id": 42
-  },
-  {
-    "title": "Intent2Query: From Natural Language Intent to Executable Spatiotemporal Queries for Multi-Agent Trajectory Retrieval",
-    "url": "https://arxiv.org/abs/2612.36222",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Retrieving meaningful spatiotemporal trajectories from large-scale driving data is essential for analyzing traffic behaviors and improving autonomous systems, yet multi-agent interactions evolving ove...",
-    "category": "models",
-    "id": 43
-  },
-  {
-    "title": "ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution",
-    "url": "https://arxiv.org/abs/2612.36225",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "LLM-based multi-agent systems increasingly rely on learnable orchestration to coordinate specialized agents for complex tasks. Self-evolving orchestration further seeks to improve the orchestration po...",
-    "category": "research",
-    "id": 44
-  },
-  {
-    "title": "STA: Stage-Turn-Anchor Scheduling for Knowledge Distillation in Multi-Turn Domain-Specific Dialogue",
-    "url": "https://arxiv.org/abs/2612.36228",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Knowledge Distillation (KD) offers an effective way to reduce the cost of deploying domain-specific Large Language Models (LLMs). In multi-turn dialogue, teacher supervision of student-generated respo...",
-    "category": "models",
-    "id": 45
-  },
-  {
-    "title": "Feeling Better Is Not Relating Better: Dynamic Working-Alliance Evaluation for Multi-Turn Emotional Support",
-    "url": "https://arxiv.org/abs/2612.36246",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Emotional support enables systems to understand and respond appropriately to human emotions in applications such as psychological counseling and role-playing. However, existing evaluations of large la...",
-    "category": "models",
-    "id": 46
-  },
-  {
-    "title": "OligoBench: Benchmarking Foundation Models for Biological Feature Discovery in Oligonucleotide Design",
-    "url": "https://arxiv.org/abs/2612.36282",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Machine learning approaches to oligonucleotide design typically predict activity from predefined molecular representations, leaving much of the biological context of the RNA target outside the represe...",
-    "category": "models",
-    "id": 47
-  },
-  {
-    "title": "ADIS-Law: Unified Scaling Laws for Annealing-Phase Domain Injection in Large Language Models",
-    "url": "https://arxiv.org/abs/2612.36285",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "Continual pre-training (CPT) enables injecting domain-specific knowledge into large language models during the learning rate annealing phase. However, this compute-efficient paradigm forces practition...",
-    "category": "models",
-    "id": 48
-  },
-  {
-    "title": "See the Deck, Remember What Works: Aesthetic Slide Generation through Experience Accumulation",
-    "url": "https://arxiv.org/abs/2612.36288",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "LLM-based slide agents often produce visually monotonous presentations, with limited feedback on deck-level aesthetics or reuse of successful design decisions across tasks. We introduce TasteSlides, a...",
-    "category": "models",
-    "id": 49
-  },
-  {
-    "title": "Aligning Rule-Governed Agents and Their Evaluation",
-    "url": "https://arxiv.org/abs/2612.36294",
-    "source": "arXiv cs.AI",
-    "date": "2026-12-23",
-    "summary": "We study rule-governed agents, whose valid behavior depends on domain rules but whose responses may be judged against the wrong standard. An agent may follow the current rule yet fail because its eval...",
     "category": "research",
     "id": 50
   }
