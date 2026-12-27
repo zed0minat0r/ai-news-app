@@ -1,216 +1,267 @@
 [
   {
-    "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
+    "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+    "source": "Tom's Hardware",
+    "date": "2026-12-27",
+    "summary": "Japan’s word of the year 2026 is 'gyurareru,' internet slang that describes a person who has been made redundant by AI.",
+    "category": "industry",
+    "image": "https://cdn.mos.cms.futurecdn.net/BYYuYX8FEmhmgPjB48MMSZ-1920-80.jpg",
+    "id": 1,
+    "featured": true
+  },
+  {
+    "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+    "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+    "source": "Tom's Hardware",
+    "date": "2026-12-27",
+    "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/j39nDAiDP2KXree97qb6JE-1920-80.jpg",
+    "id": 2
+  },
+  {
+    "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7",
+    "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+    "source": "Tom's Hardware",
+    "date": "2026-12-27",
+    "summary": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulkan score just shy of the RTX 4060's average.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/QJ7BGnw9aPPtrYmWgRFpK7-1920-80.jpg",
+    "id": 3
+  },
+  {
+    "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+    "source": "Tom's Hardware",
+    "date": "2026-12-27",
+    "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/nQbdiAHvToNbJNYqXzUbqa-1920-80.jpg",
+    "id": 4
+  },
+  {
+    "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays",
+    "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+    "source": "Tom's Hardware",
+    "date": "2026-12-27",
+    "summary": "The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choice of AMD or Intel-based CPUs.",
+    "category": "hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/TtMy3E9C5H6hX8urKt32qh-1920-80.jpg",
+    "id": 5
+  },
+  {
+    "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
     "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
     "source": "Tom's Hardware",
     "date": "2026-12-27",
     "summary": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/tLLtFtV8FofFBLJdH48T7g-1920-80.jpg",
-    "id": 1,
-    "featured": true
+    "id": 6
   },
   {
-    "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
+    "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement",
     "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
     "source": "Tom's Hardware",
     "date": "2026-12-27",
     "summary": "WinPOPBit 1.1 patches Windows 11 to boot on AMD’s Athlon 64 and Intel’s Core 2 Duo by emulating CPU instructions they lack.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/5Lbo2mA46AhuegnKFNLkR5-1920-80.jpg",
-    "id": 2
-  },
-  {
-    "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade engine shades 3D scenes with tiny 10,000-weight neural networks",
-    "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
-    "source": "Tom's Hardware",
-    "date": "2026-12-27",
-    "summary": "Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks for shading",
-    "category": "industry",
-    "image": "https://cdn.mos.cms.futurecdn.net/HLWKxy22ZxcARpV3YfCuoD-1920-80.png",
-    "id": 3
-  },
-  {
-    "title": "Ranking S A B C is the new AI slop?",
-    "url": "https://news.ycombinator.com/item?id=51073202",
-    "source": "Hacker News",
-    "date": "2026-12-27",
-    "summary": "Comments URL: https://news.ycombinator.com/item?id=51073202 Points: 1 # Comments: 0",
-    "category": "industry",
-    "id": 4
-  },
-  {
-    "title": "Show HN: Orso – open-source Mac app that turns a GitHub repo to an CMS with AI",
-    "url": "https://projectorso.cc/",
-    "source": "Hacker News",
-    "date": "2026-12-27",
-    "summary": "Article URL: https://projectorso.cc/ Comments URL: https://news.ycombinator.com/item?id=51073186 Points: 1 # Comments: 0",
-    "category": "industry",
-    "image": "https://projectorso.cc/og-default.png",
-    "id": 5
-  },
-  {
-    "title": "Show HN: FitCheck – estimate which local AI models your GPU can run",
-    "url": "https://redlinecortex.itch.io/fitcheck",
-    "source": "Hacker News",
-    "date": "2026-12-27",
-    "summary": "Article URL: https://redlinecortex.itch.io/fitcheck Comments URL: https://news.ycombinator.com/item?id=51073077 Points: 2 # Comments: 0",
-    "category": "hardware",
-    "image": "https://img.itch.zone/aW1nLzMwNzA4MTYxLnBuZw==/original/%2B%2BZRTA.png",
-    "id": 6
-  },
-  {
-    "title": "AI coding will increase your incident rate",
-    "url": "https://www.sylvainkalache.com/blog/ai-coding-will-increase-your-incident-rate",
-    "source": "Hacker News",
-    "date": "2026-12-27",
-    "summary": "Article URL: https://www.sylvainkalache.com/blog/ai-coding-will-increase-your-incident-rate Comments URL: https://news.ycombinator.com/item?id=51073040 Points: 2 # Comments: 0",
-    "category": "industry",
-    "image": "https://www.sylvainkalache.com/blog/ai-coding-will-increase-your-incident-rate/social-card.jpg",
     "id": 7
   },
   {
-    "title": "'Hacking has been democratised': banks face onslaught of AI-assisted attacks",
-    "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b",
-    "source": "Hacker News",
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "source": "TechCrunch",
     "date": "2026-12-27",
-    "summary": "Article URL: https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b Comments URL: https://news.ycombinator.com/item?id=51072626 Points: 4 # Comments: 1",
+    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
     "category": "industry",
+    "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
     "id": 8
   },
   {
-    "title": "AI-Mediated Scholarly Production and Epistemic Collapse in Political Science [pdf]",
-    "url": "https://www.jamesbisbee.com/epistemic-collapse/EpistemicCollapse_BisbeeClinton.pdf",
+    "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+    "url": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "Article URL: https://www.jamesbisbee.com/epistemic-collapse/EpistemicCollapse_BisbeeClinton.pdf Comments URL: https://news.ycombinator.com/item?id=51072468 Points: 1 # Comments: 0",
+    "summary": "Article URL: https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745 Comments URL: https://news.ycombinator.com/item?id=51077114 Points: 2 # Comments: ...",
     "category": "industry",
+    "image": "https://images.theconversation.com/files/777159/original/file-20261209-62-dmzhf7.jpg?ixlib=rb-4.1.1&rect=0%2C585%2C7008%2C3504&q=45&auto=format&w=1356&h=668&fit=crop",
     "id": 9
   },
   {
-    "title": "Ask HN: Why are certain projects AI-rewrite resistent?",
-    "url": "https://news.ycombinator.com/item?id=51072317",
+    "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+    "url": "https://news.ycombinator.com/item?id=51076993",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "After multiple years of both Rust and powerful AI models, we've seen incredible projects such as unkernel [0], the artcraft-stack [1], countless browser and javascript engines. But some projects have ...",
+    "summary": "As in the title, I see multiple leading questions in Ask HN discussions heavily boosting AI's omnipotence and extreme market share of all code and solutions present in software companies, as well as a...",
     "category": "industry",
     "id": 10
   },
   {
-    "title": "(Bit dated now) Why a tiny social media post has mathematicians rethinking AI",
-    "url": "https://theconversation.com/hello-there-the-jacobian-conjecture-is-false-thanx-why-a-tiny-social-media-post-has-mathematicians-rethinking-ai-283883",
+    "title": "Drawing sheets for converting an old warehouse into a 5 MW AI data center",
+    "url": "https://www.kkdatasvc.com/lab/air-cooled-ai-data-center-design/",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "Article URL: https://theconversation.com/hello-there-the-jacobian-conjecture-is-false-thanx-why-a-tiny-social-media-post-has-mathematicians-rethinking-ai-283883 Comments URL: https://news.ycombinator....",
-    "category": "industry",
-    "image": "https://images.theconversation.com/files/749400/original/file-20260722-77-jqo6rf.jpg?ixlib=rb-4.1.1&rect=0%2C500%2C8000%2C4000&q=45&auto=format&w=1356&h=668&fit=crop",
+    "summary": "Article URL: https://www.kkdatasvc.com/lab/air-cooled-ai-data-center-design/ Comments URL: https://news.ycombinator.com/item?id=51076853 Points: 2 # Comments: 0",
+    "category": "hardware",
+    "image": "https://www.kkdatasvc.com/lab/assets/air-cooled-hall.webp",
     "id": 11
   },
   {
-    "title": "A guide for detecting AI Imagery [pdf]",
-    "url": "https://aiforensics.org/uploads/Human_Guide_Detecting_AI_Imagery.pdf",
+    "title": "Show HN: 2026 AI Wrapped – An interactive calendar of the year in AI",
+    "url": "https://wrapped2026.artfish.ai/",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "Article URL: https://aiforensics.org/uploads/Human_Guide_Detecting_AI_Imagery.pdf Comments URL: https://news.ycombinator.com/item?id=51072286 Points: 2 # Comments: 4",
-    "category": "industry",
+    "summary": "I wanted to see what a year in AI looked like on a single calendar. How often did a new model come out? What else happened on those days? This is a curated look at 2026 through publicly documented rel...",
+    "category": "research",
+    "image": "https://wrapped2026.artfish.ai/share.png",
     "id": 12
   },
   {
-    "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
-    "url": "https://news.ycombinator.com/item?id=51072284",
+    "title": "Doctors worried after AI found to abandon medical advice as patients push back",
+    "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "There are some folks who claim they only use whatever was released most recently, regardless of lab, though I don't fully understand why you'd want change your tools more often than you can get used t...",
-    "category": "models",
+    "summary": "Article URL: https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients Comments URL: https://news.ycombinator.com/item?id=51076428 Points: 1 # Comments: 2",
+    "category": "industry",
+    "image": "https://i.guim.co.uk/img/media/16a4dc1f9dbe3c665e44e1c4f3cfd03fbd5517f5/2684_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=323c72a1af0cfdbf165727ca906e863b",
     "id": 13
   },
   {
-    "title": "Ask HN: Do you think AI is capable of making VR mainstream",
-    "url": "https://news.ycombinator.com/item?id=51072085",
+    "title": "My ongoing experiment in accelerating research with AI",
+    "url": "https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "We’ve seen VR have trouble getting properly adopted. Part of it seems to be hardware, some of it software. How do you think the next 5 years will go with VR? Comments URL: https://news.ycombinator.com...",
-    "category": "industry",
+    "summary": "Article URL: https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating Comments URL: https://news.ycombinator.com/item?id=51076392 Points: 2 # Comments: 0",
+    "category": "research",
+    "image": "https://substackcdn.com/image/fetch/$s_!SmAQ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa3fe3cf-7a01-4078-8f49-c9f915cb5503_1500x1850.png",
     "id": 14
   },
   {
-    "title": "Advent of Puzzles: 50k players in a month, AI cheaters, and revenue",
-    "url": "https://adventofpuzzles.io/blog/25-days-advent-of-puzzles",
+    "title": "Radiance: Local AI inference engine for AMD GPUs",
+    "url": "https://git.stilldeadco.de/radiance/radiance-ro",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "Article URL: https://adventofpuzzles.io/blog/25-days-advent-of-puzzles Comments URL: https://news.ycombinator.com/item?id=51072067 Points: 2 # Comments: 1",
-    "category": "industry",
-    "image": "https://adventofpuzzles.io/images/og-preview.jpg",
+    "summary": "Article URL: https://git.stilldeadco.de/radiance/radiance-ro Comments URL: https://news.ycombinator.com/item?id=51076240 Points: 2 # Comments: 0",
+    "category": "hardware",
+    "image": "https://git.stilldeadco.de/radiance/radiance-ro/-/summary-card",
     "id": 15
   },
   {
-    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "url": "https://www.nippon.com/en/articles/-/58275",
+    "title": "Show HN: System Design – I Learnt the Voice AI the Hard Way",
+    "url": "https://twitter.com/mahimaica/status/2136670868042326197",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 155 # Comments: 107",
+    "summary": "Article URL: https://twitter.com/mahimaica/status/2136670868042326197 Comments URL: https://news.ycombinator.com/item?id=51076163 Points: 2 # Comments: 1",
     "category": "industry",
-    "image": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
     "id": 16
   },
   {
-    "title": "AI Coding Agent for Building Ambitious Software with No Limits",
-    "url": "https://joinandika.com",
+    "title": "Large AI data centers reach 100 MW in a median of 2.5 years",
+    "url": "https://epoch.ai/data-insights/ai-data-center-build-times",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "Article URL: https://joinandika.com Comments URL: https://news.ycombinator.com/item?id=51072020 Points: 1 # Comments: 2",
-    "category": "industry",
-    "image": "https://joinandika.com/opengraph-image",
+    "summary": "Article URL: https://epoch.ai/data-insights/ai-data-center-build-times Comments URL: https://news.ycombinator.com/item?id=51076096 Points: 2 # Comments: 0",
+    "category": "hardware",
+    "image": "https://epoch.ai/assets/images/data-insights/ai-data-center-build-times/t-ai-data-center-build-times.png",
     "id": 17
   },
   {
-    "title": "My red lines for coding with AI",
-    "url": "https://en.andros.dev/blog/fa345c8b/my-red-lines-for-coding-with-ai/",
+    "title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
+    "url": "https://news.ycombinator.com/item?id=51076089",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "Article URL: https://en.andros.dev/blog/fa345c8b/my-red-lines-for-coding-with-ai/ Comments URL: https://news.ycombinator.com/item?id=51071856 Points: 1 # Comments: 9",
-    "category": "industry",
-    "image": "https://img.andros.dev/ogLFT3LMMh1q4hPZI8a4yIybt6A=/600x0/filters:format(avif):quality(85)/https://andros.dev/media/thumbnails/tingey-injury-law-firm-DZpc4UY8ZtY-unsplash-3x2.jpg",
+    "summary": "A tech investor known for his early stakes in Airbnb and Shopify lists cybersecurity as his top play going into the new year. FirstMark Capital founder and partner Rick Heitzmann has aggressive invest...",
+    "category": "hardware",
     "id": 18
   },
   {
-    "title": "Ask HN: Is anyone reading AI summary websites?",
-    "url": "https://news.ycombinator.com/item?id=51071682",
+    "title": "I put AI in a Soviet toy car",
+    "url": "https://www.youtube.com/watch?v=6ObvhGhQrnI",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "I've recently migrated my blog's server, and decided to leave my blacklist service off. It seems like I get 100k visits a day on my tiny blog. My black list is back on. A majority of those requests po...",
-    "category": "hardware",
+    "summary": "Article URL: https://www.youtube.com/watch?v=6ObvhGhQrnI Comments URL: https://news.ycombinator.com/item?id=51075802 Points: 2 # Comments: 0",
+    "category": "industry",
     "id": 19
   },
   {
-    "title": "Miser – A security-first AI Gateway that saves you real money",
-    "url": "https://github.com/rshetty/miser",
+    "title": "LLM-Written Transformers for Long Algorithmic Reasoning",
+    "url": "https://github.com/mbzuai-oryx/LoopedWSP",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "Article URL: https://github.com/rshetty/miser Comments URL: https://news.ycombinator.com/item?id=51071605 Points: 4 # Comments: 0",
-    "category": "industry",
-    "image": "https://opengraph.githubassets.com/ccaeb56283272db9862eedfa849e87436e16cf85ae42ddf4b3132fb63bbdaf72/rShetty/miser",
+    "summary": "Article URL: https://github.com/mbzuai-oryx/LoopedWSP Comments URL: https://news.ycombinator.com/item?id=51075759 Points: 1 # Comments: 0",
+    "category": "models",
+    "image": "https://repository-images.githubusercontent.com/1468373092/8cebf3e4-7d33-4b7c-b929-d7cdf9986e8e",
     "id": 20
   },
   {
-    "title": "Show HN: DLP in Miser AI Gateway",
-    "url": "https://rajeev.me/writing/miser-dlp-ai-gateway",
+    "title": "Quisling AI Devs",
+    "url": "https://kolektiva.social/@LeftistLawyer/117859236972552656",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "Article URL: https://rajeev.me/writing/miser-dlp-ai-gateway Comments URL: https://news.ycombinator.com/item?id=51071562 Points: 2 # Comments: 0",
+    "summary": "Article URL: https://kolektiva.social/@LeftistLawyer/117859236972552656 Comments URL: https://news.ycombinator.com/item?id=51075718 Points: 3 # Comments: 1",
     "category": "industry",
-    "image": "https://lovable.dev/opengraph-image-p98pqg.png",
     "id": 21
   },
   {
-    "title": "Can AI fight cyber attacks?",
-    "url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
+    "title": "AI agent swarm and a terminated 18-year family YouTube archive",
+    "url": "https://channel-recovery.apps.grok.bot",
     "source": "Hacker News",
     "date": "2026-12-27",
-    "summary": "Article URL: https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313 Comments URL: https://news.ycombinator.com/item?id=510...",
-    "category": "industry",
-    "image": "https://d2yds90mtvelsl.cloudfront.net/original/4X/e/a/2/ea2d0c606cb94b52e9abe5c455854938f8fd347b.png",
+    "summary": "Article URL: https://channel-recovery.apps.grok.bot Comments URL: https://news.ycombinator.com/item?id=51075602 Points: 1 # Comments: 1",
+    "category": "models",
+    "image": "https://channel-recovery.apps.grok.bot/og-smoking-gun.png",
     "id": 22
+  },
+  {
+    "title": "The human workforce behind AI",
+    "url": "https://www.youtube.com/watch?v=HYo5TSF_TR4",
+    "source": "Hacker News",
+    "date": "2026-12-27",
+    "summary": "Article URL: https://www.youtube.com/watch?v=HYo5TSF_TR4 Comments URL: https://news.ycombinator.com/item?id=51075573 Points: 2 # Comments: 0",
+    "category": "industry",
+    "id": 23
+  },
+  {
+    "title": "Year in review 2026 – AI Pilled",
+    "url": "https://andrewpwheeler.com/2026/12/22/year-in-review-2026-ai-pilled/",
+    "source": "Hacker News",
+    "date": "2026-12-27",
+    "summary": "Article URL: https://andrewpwheeler.com/2026/12/22/year-in-review-2026-ai-pilled/ Comments URL: https://news.ycombinator.com/item?id=51075143 Points: 2 # Comments: 0",
+    "category": "industry",
+    "image": "https://crimede-coder.com/images/LLM_CoverPage_Print.png",
+    "id": 24
+  },
+  {
+    "title": "Yo chat check AI hardware builder pls",
+    "url": "https://www.artano.dev/",
+    "source": "Hacker News",
+    "date": "2026-12-27",
+    "summary": "Article URL: https://www.artano.dev/ Comments URL: https://news.ycombinator.com/item?id=51075134 Points: 1 # Comments: 1",
+    "category": "industry",
+    "image": "https://artano.dev/og-image.png",
+    "id": 25
+  },
+  {
+    "title": "AI, anacron backdoor, analysis of social dynamics",
+    "url": "https://fedi.slightly.tech/@joepie91/statuses/01MAPPCMXE1V0T3C57QE6987S2",
+    "source": "Hacker News",
+    "date": "2026-12-27",
+    "summary": "Article URL: https://fedi.slightly.tech/@joepie91/statuses/01MAPPCMXE1V0T3C57QE6987S2 Comments URL: https://news.ycombinator.com/item?id=51075058 Points: 5 # Comments: 2",
+    "category": "industry",
+    "id": 26
+  },
+  {
+    "title": "Show HN: GameHunt – 78 browser games people built with AI",
+    "url": "https://gamehunt.lol/",
+    "source": "Hacker News",
+    "date": "2026-12-27",
+    "summary": "Article URL: https://gamehunt.lol/ Comments URL: https://news.ycombinator.com/item?id=51075022 Points: 1 # Comments: 0",
+    "category": "industry",
+    "image": "https://gamehunt.lol/og-ai.jpg",
+    "id": 27
   },
   {
     "title": "Vibe Printing Is the Future of Manufacturing",
@@ -220,7 +271,7 @@
     "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
     "category": "industry",
     "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/191:100/w_1280,c_limit/Home%20Factory%20final.jpg",
-    "id": 23
+    "id": 28
   },
   {
     "title": "It’s Official. I’m a Widget Guy Now",
@@ -230,27 +281,17 @@
     "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
     "category": "models",
     "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/191:100/w_1280,c_limit/GettyImages-2306943809.jpg",
-    "id": 24
+    "id": 29
   },
   {
-    "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+    "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD",
     "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
     "source": "Tom's Hardware",
     "date": "2026-12-26",
     "summary": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/kSrrdGUddrvzzD6d7HCSL6-1920-80.jpg",
-    "id": 25
-  },
-  {
-    "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
-    "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
-    "source": "Tom's Hardware",
-    "date": "2026-12-26",
-    "summary": "Missed the Black Friday/Cyber Monday deals? Save $184 and get a 3-item combo for only $1,004, including a Ryzen 7 7800X3D, 32GB of DDR5-6000 RAM, and an Asus X870E motherboard.",
-    "category": "hardware",
-    "image": "https://cdn.mos.cms.futurecdn.net/VKjcHnm4z45vXxawghVFQ6-1920-80.png",
-    "id": 26
+    "id": 30
   },
   {
     "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
@@ -260,7 +301,7 @@
     "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/W56GEgM7rNEJuGFghffLiX-1920-80.jpg",
-    "id": 27
+    "id": 31
   },
   {
     "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs",
@@ -270,7 +311,7 @@
     "summary": "Companies that exceed rare earth quotas by over 30% face shutdowns in China as CCP tightens regulations.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/4HJYkYFh8nWGoQyNT7DE2W-1920-80.jpg",
-    "id": 28
+    "id": 32
   },
   {
     "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’",
@@ -280,7 +321,7 @@
     "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-1920-80.jpg",
-    "id": 29
+    "id": 33
   },
   {
     "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy",
@@ -290,7 +331,7 @@
     "summary": "Firmware developers have enabled a whole new level of 3D printer benchmarking after they shared the code to run classic PC games like Doom 3, Quake III, and Diablo with Hellfire on their 3D printer’s ...",
     "category": "models",
     "image": "https://cdn.mos.cms.futurecdn.net/B34ZuQYoBjUCdeCxJc4qs4-1920-80.jpg",
-    "id": 30
+    "id": 34
   },
   {
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -300,7 +341,7 @@
     "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e...",
     "category": "industry",
     "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
-    "id": 31
+    "id": 35
   },
   {
     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -310,7 +351,7 @@
     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
     "category": "research",
     "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
-    "id": 32
+    "id": 36
   },
   {
     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
@@ -320,7 +361,7 @@
     "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
     "category": "models",
     "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/191:100/w_1280,c_limit/GettyImages-2248947426.jpg",
-    "id": 33
+    "id": 37
   },
   {
     "title": "You’ll Need to Update Your Phone More Often Now",
@@ -330,7 +371,7 @@
     "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
     "category": "tools",
     "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/191:100/w_1280,c_limit/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
-    "id": 34
+    "id": 38
   },
   {
     "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
@@ -340,7 +381,7 @@
     "summary": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?",
     "category": "industry",
     "image": "https://cdn.mos.cms.futurecdn.net/JpBNWPDrJ4GTGtuGKs4cDh-1920-80.jpg",
-    "id": 35
+    "id": 39
   },
   {
     "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
@@ -350,7 +391,7 @@
     "summary": "xQc rips off an upcoming Steam game using Claude and has the original game's indie developer \"disappointed and stressed out\"",
     "category": "models",
     "image": "https://cdn.mos.cms.futurecdn.net/cwHz8y8jDJUPaRwz7BnnaM-1920-80.jpg",
-    "id": 36
+    "id": 40
   },
   {
     "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
@@ -360,7 +401,7 @@
     "summary": "Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into one 2,795-byte QR code.",
     "category": "models",
     "image": "https://cdn.mos.cms.futurecdn.net/mqvfhvfjCPxMrnSopyQXVd-1920-80.jpg",
-    "id": 37
+    "id": 41
   },
   {
     "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
@@ -370,7 +411,7 @@
     "summary": "President Trump said that the bill would hurt the U.S. economy.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/BzZHce3ENXr3ovHF9F4yVh-1920-80.jpg",
-    "id": 38
+    "id": 42
   },
   {
     "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
@@ -380,7 +421,7 @@
     "summary": "A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings represented.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/TYHar4cKk6op3UJSMcj3Qn-1920-80.jpg",
-    "id": 39
+    "id": 43
   },
   {
     "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
@@ -390,7 +431,7 @@
     "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
     "category": "hardware",
     "image": "https://cdn.mos.cms.futurecdn.net/NEtVwmnEYYbsRdAy4b6GBh-1920-80.jpg",
-    "id": 40
+    "id": 44
   },
   {
     "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator",
@@ -400,7 +441,7 @@
     "summary": "Windows Notepad and Paint now demand a Microsoft 365 subscription in addition to being a signed-in user",
     "category": "tools",
     "image": "https://cdn.mos.cms.futurecdn.net/Lprea3UQKgEfTJQJKLT4qa-1920-80.jpg",
-    "id": 41
+    "id": 45
   },
   {
     "title": "2026 was the year AI pace-quitting became a thing",
@@ -410,86 +451,46 @@
     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i...",
     "category": "research",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
-    "id": 42
-  },
-  {
-    "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions",
-    "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-    "source": "Tom's Hardware",
-    "date": "2026-12-24",
-    "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
-    "category": "hardware",
-    "image": "https://cdn.mos.cms.futurecdn.net/9s4UsdKsEMr8jgYi7ejnqS-1920-80.jpg",
-    "id": 43
-  },
-  {
-    "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
-    "source": "Tom's Hardware",
-    "date": "2026-12-24",
-    "summary": "AI tech companies want to ensure that they have a continuous supply of memory chips to avoid costly delays for their data center projects because of a lack of supply.",
-    "category": "hardware",
-    "image": "https://cdn.mos.cms.futurecdn.net/7kzT6AooiLQM6sBGz8YDKg-1920-80.jpg",
-    "id": 44
-  },
-  {
-    "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips",
-    "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
-    "source": "Tom's Hardware",
-    "date": "2026-12-24",
-    "summary": "A Redditor repasting a second-hand MSI GeForce GTX 1650 Ventus found double-sided tape on the card’s VRAM.",
-    "category": "hardware",
-    "image": "https://cdn.mos.cms.futurecdn.net/Jy2YSXbQ24V6QaV7hLx5Wn-1920-80.jpg",
-    "id": 45
-  },
-  {
-    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
-    "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-    "source": "Tom's Hardware",
-    "date": "2026-12-24",
-    "summary": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11. In early tests, the driver shows significant improvements in S...",
-    "category": "hardware",
-    "image": "https://cdn.mos.cms.futurecdn.net/gcvqJobK3ytR69aF9RYcmQ-1920-80.jpg",
     "id": 46
   },
   {
-    "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
-    "url": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
-    "source": "Tom's Hardware",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "source": "TechCrunch",
     "date": "2026-12-24",
-    "summary": "Investors are betting that printed paper could protect companies against cyberattack-driven data loss.",
-    "category": "research",
-    "image": "https://cdn.mos.cms.futurecdn.net/VekNuWopCQRA2xQg6sTZAa-1920-80.png",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "category": "tools",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
     "id": 47
   },
   {
-    "title": "China's chipmaking equipment imports hit a record $31.5 billion",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
-    "source": "Tom's Hardware",
+    "title": "Why tech made us feel insane this year",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "source": "TechCrunch",
     "date": "2026-12-24",
-    "summary": "China remains one of the key markets for wafer fabrication equipment despite tightening export controls.",
-    "category": "hardware",
-    "image": "https://cdn.mos.cms.futurecdn.net/sF5kjc768gySpL2e9YSSqA-1920-80.jpg",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "category": "industry",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
     "id": 48
   },
   {
-    "title": "Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod",
-    "url": "https://www.tomshardware.com/monitors/gaming-monitors/annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-fixes-feature-with-a-one-byte-ai-firmware-mod-unlocks-static-control-though-bricking-and-burn-in-risks-remain",
-    "source": "Tom's Hardware",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "source": "TechCrunch",
     "date": "2026-12-24",
-    "summary": "The custom firmware is based on an older release and has only been tested on one monitor, so owners should consider the potential risks before flashing it.",
-    "category": "industry",
-    "image": "https://cdn.mos.cms.futurecdn.net/kDddZ8tE3QwoEvewaoHyQ3-1920-80.jpg",
+    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "category": "models",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
     "id": 49
   },
   {
-    "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations",
-    "url": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
-    "source": "Tom's Hardware",
+    "title": "AI is giving people an extreme case of future shock",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "source": "MIT Tech Review",
     "date": "2026-12-24",
-    "summary": "Developer shares AI-assisted patches for the GCC compiler that can provide an impressive processing performance boost for AMD’s decade+ old Bulldozer family CPUs.",
-    "category": "hardware",
-    "image": "https://cdn.mos.cms.futurecdn.net/F4CVwAAfSEVdnNoEJ9uqZK-1920-80.jpg",
+    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropi...",
+    "category": "models",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/HR-thumb.jpg?resize=1200,600",
     "id": 50
   }
 ]
